@@ -2,7 +2,10 @@
 
 **Minecraft 1.21.1 · NeoForge**
 
-These examples let you grow budding amethyst with Pulvis Philosophorum and infuse a recovery compass at a Transfinite Matrix. Use a [data pack](#data-pack), [KubeJS](#kubejs) or [CraftTweaker](#crafttweaker). Pick one method to avoid duplicate recipes. All three use the same [blueprint](#blueprint) for the amethyst structure.
+These examples let you grow budding amethyst with Pulvis Philosophorum and infuse a recovery compass at a Transfinite Matrix. Choose one set of examples to avoid duplicate recipes.
+
+- [KubeJS with KubeJS Thaumaturge](#with-kubejs-thaumaturge) can define everything in one script.
+- [Data packs](#data-pack), [KubeJS alone](#without-kubejs-thaumaturge) and [CraftTweaker](#crafttweaker) use the [blueprint file](#blueprint) below.
 
 | Recipe type | What it requires |
 | --- | --- |
@@ -92,7 +95,56 @@ The Transfinite Matrix checks unlocked exclusive recipes first. It can still run
 
 ## KubeJS
 
-Save as `kubejs/server_scripts/terminus.js`. The amethyst recipe uses the [blueprint](#blueprint) above.
+### With KubeJS Thaumaturge
+
+Install [KubeJS Thaumaturge](https://www.curseforge.com/minecraft/mc-mods/kubejs-thaumaturge) alongside KubeJS. Save this single script as `kubejs/server_scripts/terminus.js`. It creates the blueprint and both recipes, so you can skip the data pack.
+
+```js
+ServerEvents.registry('thaumaturge:blueprint', event => {
+  event.create('example:budding_amethyst').json({
+    x_size: 1, y_size: 2, z_size: 1,
+    pattern: [['A'], ['C']],
+    keys: {
+      A: {
+        source: { type: 'block', block: 'minecraft:amethyst_block' },
+        target: { type: 'state', state: { Name: 'minecraft:budding_amethyst' } }
+      },
+      C: { source: { type: 'block', block: 'minecraft:calcite' } }
+    }
+  })
+})
+
+ServerEvents.recipes(event => {
+  event.recipes.arcane_terminus.pulvis_dust_trigger_multiblock(
+    Item.of('minecraft:budding_amethyst'),
+    'example:budding_amethyst'
+  ).id('example:budding_amethyst')
+
+  event.recipes.arcane_terminus.limit_matrix_infusion(
+    Item.of('minecraft:recovery_compass'),
+    'minecraft:compass',
+    ['minecraft:echo_shard', 'minecraft:echo_shard'],
+    [
+      { aspect: 'thaumaturge:ordo', amount: 16 },
+      { aspect: 'arcane_terminus:spatiotempus', amount: 8 }
+    ]
+  ).instability(2).research({ entry: 'arcane_terminus:limit_matrix', stage: 1 })
+   .id('example:recovery_compass')
+})
+```
+
+The two methods take the same arguments as their Thaumaturge counterparts. Both accept `.research(...)`. The compass example requires stage 1 of the Transfinite Matrix research. Remove `.research(...)` to make it available to everyone.
+
+| Method on `event.recipes.arcane_terminus` | Arguments in order |
+| --- | --- |
+| `pulvis_dust_trigger_multiblock` | Result stack, blueprint ID |
+| `limit_matrix_infusion` | Result stack, central ingredient, outer ingredients, essentia |
+
+After editing `ServerEvents.registry`, reopen the world or restart the server. Changes inside `ServerEvents.recipes` take effect on `/reload`.
+
+### Without KubeJS Thaumaturge
+
+Use `event.custom` in `kubejs/server_scripts/terminus.js` and supply the [blueprint](#blueprint) in a data pack.
 
 ```js
 ServerEvents.recipes(event => {
