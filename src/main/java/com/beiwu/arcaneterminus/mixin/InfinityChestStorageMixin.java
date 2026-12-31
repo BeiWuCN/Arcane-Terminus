@@ -26,7 +26,7 @@ abstract class InfinityChestStorageMixin extends ChestHandler {
 
     // One absent item otherwise disables persistence for every channel in the server manager.
     @ModifyArg(method = "initialize", at = @At(value = "INVOKE",
-            target = "Lcommittee/nova/mods/avaritia/core/chest/ServerChestHandler;loadCurrentItems(Lnet/minecraft/nbt/ListTag;)V"))
+            target = "Lcommittee/nova/mods/avaritia/core/chest/ServerChestHandler;loadCurrentItems(Lnet/minecraft/nbt/ListTag;Lcom/mojang/serialization/DynamicOps;)V"))
     private ListTag arcaneTerminus$keepMissingItems(ListTag items) {
         ListTag known = null;
         for (int i = 0; i < items.size(); i++) {
