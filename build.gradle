@@ -54,7 +54,7 @@ repositories {
 }
 
 base {
-    archivesName = mod_id
+    archivesName = "${mod_id}-${minecraft_version}-neoforge"
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
@@ -189,8 +189,4 @@ idea {
         downloadSources = true
         downloadJavadoc = true
     }
-}
-
-tasks.named('jar', Jar).configure {
-    archiveFileName = "${mod_id}-${mod_version}-NeoForge-${minecraft_version}.jar"
 }

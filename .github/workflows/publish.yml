@@ -45,8 +45,8 @@ jobs:
             jq -e '.isPrerelease == true' release.json
           fi
           jq -r .body release.json > changelog.md
-          gh release download "$TAG" -p "arcane_terminus-$version-NeoForge-$game.jar"
-          unzip -p "arcane_terminus-$version-NeoForge-$game.jar" META-INF/neoforge.mods.toml | grep -F "version=\"$version\""
+          gh release download "$TAG" -p "arcane_terminus-$game-neoforge-$version.jar"
+          unzip -p "arcane_terminus-$game-neoforge-$version.jar" META-INF/neoforge.mods.toml | grep -F "version=\"$version\""
           echo "channel=$channel" >> "$GITHUB_OUTPUT"
           echo "game=$game" >> "$GITHUB_OUTPUT"
           echo "version=$version" >> "$GITHUB_OUTPUT"
@@ -57,7 +57,7 @@ jobs:
         with:
           curseforge-id: 1892581
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
-          files: arcane_terminus-*.jar
+          files: arcane_terminus-${{ steps.release.outputs.game }}-neoforge-${{ steps.release.outputs.version }}.jar
           name: Arcane Terminus ${{ steps.release.outputs.version }} - Minecraft ${{ steps.release.outputs.game }} NeoForge
           version: ${{ env.TAG }}
           version-type: ${{ steps.release.outputs.channel }}
