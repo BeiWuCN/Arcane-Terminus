@@ -28,13 +28,15 @@ jobs:
       - name: Check release and download its JAR
         id: release
         shell: bash
+        env:
+          TAG: ${{ inputs.tag || github.event.release.tag_name }}
         run: |
           set -euo pipefail
           [[ "$TAG" =~ ^v([0-9.]+-(alpha|beta|release|hotfix))-(1\.21\.1)$ ]]
           version=${BASH_REMATCH[1]}
           channel=${BASH_REMATCH[2]}
           game=${BASH_REMATCH[3]}
-          gh release view "$TAG" --json body,isPrerelease,isDraft > release.json
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json body,isPrerelease,isDraft > release.json
           jq -e '.isDraft == false' release.json
           if [[ "$channel" == hotfix ]]; then
             channel=$(jq -r 'if .isPrerelease then "beta" else "release" end' release.json)
@@ -45,8 +47,10 @@ jobs:
             jq -e '.isPrerelease == true' release.json
           fi
           jq -r .body release.json > changelog.md
-          gh release download "$TAG" -p "arcane_terminus-$game-neoforge-$version.jar"
-          unzip -p "arcane_terminus-$game-neoforge-$version.jar" META-INF/neoforge.mods.toml | grep -F "version=\"$version\""
+          mkdir -p dist
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "arcane_terminus-$game-neoforge-$version.jar" --dir dist
+          ls -l dist
+          unzip -p "dist/arcane_terminus-$game-neoforge-$version.jar" META-INF/neoforge.mods.toml | grep -F "version=\"$version\""
           echo "channel=$channel" >> "$GITHUB_OUTPUT"
           echo "game=$game" >> "$GITHUB_OUTPUT"
           echo "version=$version" >> "$GITHUB_OUTPUT"
@@ -57,7 +61,7 @@ jobs:
         with:
           curseforge-id: 1892581
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
-          files: arcane_terminus-${{ steps.release.outputs.game }}-neoforge-${{ steps.release.outputs.version }}.jar
+          files: dist/arcane_terminus-${{ steps.release.outputs.game }}-neoforge-${{ steps.release.outputs.version }}.jar
           name: Arcane Terminus ${{ steps.release.outputs.version }} - Minecraft ${{ steps.release.outputs.game }} NeoForge
           version: ${{ env.TAG }}
           version-type: ${{ steps.release.outputs.channel }}
