@@ -50,7 +50,7 @@ jobs:
           mkdir -p dist
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "arcane_terminus-$game-neoforge-$version.jar" --dir dist
           ls -l dist
-          unzip -p "dist/arcane_terminus-$game-neoforge-$version.jar" META-INF/neoforge.mods.toml | grep -F "version=\"$version\""
+          unzip -p "dist/arcane_terminus-$game-neoforge-$version.jar" META-INF/neoforge.mods.toml | grep -Eq "version[[:space:]]*=[[:space:]]*\"$version\""
           echo "channel=$channel" >> "$GITHUB_OUTPUT"
           echo "game=$game" >> "$GITHUB_OUTPUT"
           echo "version=$version" >> "$GITHUB_OUTPUT"
