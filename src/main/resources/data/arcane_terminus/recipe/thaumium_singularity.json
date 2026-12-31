@@ -1,0 +1,13 @@
+{
+  "type": "avaritia:compressor",
+  "ingredient": {
+    "item": "thaumaturge:ingot_thaumium"
+  },
+  "result": {
+    "components": {
+      "avaritia:singularity_id": "arcane_terminus:thaumium"
+    },
+    "id": "avaritia:singularity"
+  },
+  "timeCost": 240
+}

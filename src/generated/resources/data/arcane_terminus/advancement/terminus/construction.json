@@ -1,0 +1,47 @@
+{
+  "parent": "arcane_terminus:terminus/crystal_matrix_plate",
+  "criteria": {
+    "construct": {
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane_terminus:limit_alchemical_construct"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "frame": {
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane_terminus:limit_frame"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.construction.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:limit_frame"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.construction"
+    }
+  },
+  "requirements": [
+    [
+      "frame"
+    ],
+    [
+      "construct"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

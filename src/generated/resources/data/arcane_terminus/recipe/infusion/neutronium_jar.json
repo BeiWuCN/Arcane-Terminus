@@ -1,0 +1,63 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:vinculum"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:praecantatio"
+    }
+  ],
+  "catalyst": {
+    "type": "neoforge:components",
+    "components": {
+      "minecraft:attribute_modifiers": {
+        "modifiers": []
+      },
+      "minecraft:enchantments": {
+        "levels": {}
+      },
+      "minecraft:lore": [],
+      "minecraft:max_stack_size": 64,
+      "minecraft:rarity": "rare",
+      "minecraft:repair_cost": 0
+    },
+    "items": "arcane_terminus:crystal_matrix_jar",
+    "strict": true
+  },
+  "components": [
+    {
+      "item": "thaumaturge:tube_buffer"
+    },
+    {
+      "item": "arcane_terminus:neutron_plate"
+    },
+    {
+      "item": "avaritia:neutron_gear"
+    },
+    {
+      "item": "thaumaturge:tube_buffer"
+    },
+    {
+      "item": "arcane_terminus:neutron_plate"
+    },
+    {
+      "item": "avaritia:neutron_gear"
+    }
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "arcane_terminus:neutronium_jar",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:neutronium_jar"
+  }
+}

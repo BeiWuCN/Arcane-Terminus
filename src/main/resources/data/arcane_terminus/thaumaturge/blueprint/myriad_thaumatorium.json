@@ -1,0 +1,46 @@
+{
+  "x_size": 1,
+  "y_size": 3,
+  "z_size": 1,
+  "keys": {
+    "T": {
+      "source": {
+        "type": "block",
+        "block": "arcane_terminus:limit_alchemical_construct"
+      },
+      "target": {
+        "type": "block",
+        "block": "arcane_terminus:myriad_thaumatorium_top",
+        "apply_player_facing": true
+      }
+    },
+    "M": {
+      "source": {
+        "type": "block",
+        "block": "arcane_terminus:limit_alchemical_construct"
+      },
+      "target": {
+        "type": "block",
+        "block": "arcane_terminus:myriad_thaumatorium",
+        "apply_player_facing": true
+      }
+    },
+    "B": {
+      "source": {
+        "type": "block",
+        "block": "arcane_terminus:neutronium_crucible"
+      }
+    }
+  },
+  "pattern": [
+    [
+      "T"
+    ],
+    [
+      "M"
+    ],
+    [
+      "B"
+    ]
+  ]
+}

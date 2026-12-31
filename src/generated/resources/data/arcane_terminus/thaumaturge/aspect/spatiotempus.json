@@ -1,0 +1,10 @@
+{
+  "blend": 771,
+  "color": 6609116,
+  "components": [
+    "thaumaturge:motus",
+    "thaumaturge:vacuos"
+  ],
+  "tag": "spatiotempus",
+  "texture": "arcane_terminus:textures/aspects/spatiotempus.png"
+}

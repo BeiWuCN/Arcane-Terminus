@@ -1,0 +1,91 @@
+{
+  "category": "arcane_terminus:arcane_terminus",
+  "name": "item.arcane_terminus.causality_collapser_pearl",
+  "parents": [
+    "arcane_terminus:infinitus_collector",
+    "thaumaturge:rift_closer"
+  ],
+  "column": 4,
+  "row": 6,
+  "meta": [
+    "hex"
+  ],
+  "icons": [
+    "arcane_terminus:causality_collapser_pearl"
+  ],
+  "stages": [
+    {
+      "text": "research.arcane_terminus.causality_collapser_pearl.notes",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "arcane_terminus:arcane_terminus",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "thaumaturge:causality_collapser"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "avaritia:endest_pearl"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.arcane_terminus.causality_collapser_pearl.stage_0",
+      "recipes": [
+        "arcane_terminus:infusion/causality_collapser_pearl"
+      ],
+      "craft": [
+        {
+          "items": [
+            "arcane_terminus:causality_collapser_pearl"
+          ],
+          "amount": 1
+        }
+      ]
+    }
+  ],
+  "complexity": 3,
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:vitreus",
+      "amount": 1
+    },
+    {
+      "aspect": "arcane_terminus:spatiotempus",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:motus",
+      "amount": 1
+    },
+    {
+      "aspect": "arcane_terminus:terminus",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "arcane_terminus:block/nine_realms_furnace",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+    "side": "arcane_terminus:block/nine_realms_furnace_ice",
+    "mouth": "arcane_terminus:block/nine_realms_furnace_mouth_ice",
+    "rim": "arcane_terminus:block/furnace_radiance_ice"
+  }
+}

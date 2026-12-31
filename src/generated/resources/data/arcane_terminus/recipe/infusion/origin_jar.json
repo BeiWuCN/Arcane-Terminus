@@ -1,0 +1,95 @@
+{
+  "type": "arcane_terminus:limit_matrix_infusion",
+  "aspects": [
+    {
+      "amount": 12000,
+      "aspect": "arcane_terminus:infinitas"
+    },
+    {
+      "amount": 12000,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 8000,
+      "aspect": "arcane_terminus:spatiotempus"
+    },
+    {
+      "amount": 10000,
+      "aspect": "arcane_terminus:cosmos"
+    },
+    {
+      "amount": 8000,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 8000,
+      "aspect": "thaumaturge:auram"
+    },
+    {
+      "amount": 8000,
+      "aspect": "thaumaturge:alkimia"
+    },
+    {
+      "amount": 8000,
+      "aspect": "thaumaturge:permutatio"
+    },
+    {
+      "amount": 8000,
+      "aspect": "thaumaturge:vinculum"
+    },
+    {
+      "amount": 12000,
+      "aspect": "arcane_terminus:terminus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:jar_creative"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:crystal_ignis"
+    },
+    {
+      "item": "arcane_terminus:pulvis_philosophorum"
+    },
+    {
+      "item": "thaumaturge:crystal_aer"
+    },
+    {
+      "item": "avaritia:eternal_singularity"
+    },
+    {
+      "item": "thaumaturge:crystal_terra"
+    },
+    {
+      "item": "arcane_terminus:extremely_primordial_pearl"
+    },
+    {
+      "item": "thaumaturge:crystal_aqua"
+    },
+    {
+      "item": "arcane_terminus:pulvis_philosophorum"
+    },
+    {
+      "item": "thaumaturge:crystal_ordo"
+    },
+    {
+      "item": "avaritia:eternal_singularity"
+    },
+    {
+      "item": "thaumaturge:crystal_perditio"
+    },
+    {
+      "item": "avaritia:infinity"
+    }
+  ],
+  "instability": 12,
+  "research": {
+    "entry": "arcane_terminus:origin_jar",
+    "stage": 2
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:origin_jar"
+  }
+}

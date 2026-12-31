@@ -1,0 +1,36 @@
+{
+  "parent": "arcane_terminus:terminus/cosmic_neutronium_essentia_smeltery",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "location": [
+          {
+            "block": "arcane_terminus:neutronium_alembic",
+            "condition": "minecraft:block_state_property"
+          }
+        ]
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.neutronium_alembic.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:neutronium_alembic"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.neutronium_alembic"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,38 @@
+{
+  "parent": "arcane_terminus:terminus/sibyl_leaf",
+  "criteria": {
+    "supplies": {
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane_terminus:sibyl_leaf"
+          },
+          {
+            "items": "arcane_terminus:infinity_scribing_tools"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.writing.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:infinity_scribing_tools"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.writing"
+    }
+  },
+  "requirements": [
+    [
+      "supplies"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

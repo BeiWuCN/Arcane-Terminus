@@ -1,0 +1,14 @@
+{
+  "vertex": "arcane_terminus:origin_fullscreen",
+  "fragment": "arcane_terminus:origin_glow_composite",
+  "attributes": [
+    "Position",
+    "UV0"
+  ],
+  "samplers": [
+    {
+      "name": "Source"
+    }
+  ],
+  "uniforms": []
+}

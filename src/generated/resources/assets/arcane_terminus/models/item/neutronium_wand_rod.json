@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "halo": {
+    "color": -2130706433,
+    "pulse": false,
+    "size": 4,
+    "texture": "#halo"
+  },
+  "loader": "avaritia:halo",
+  "textures": {
+    "halo": "avaritia:misc/halo_noise",
+    "layer0": "arcane_terminus:item/neutronium_wand_rod"
+  }
+}

@@ -1,0 +1,2936 @@
+{
+  "values": {
+    "arcane_terminus:aegis_girdle": [
+      {
+        "amount": 400,
+        "aspect": "thaumaturge:praemunio"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:akashic_record": [
+      {
+        "amount": 384,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:spiritus"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "arcane_terminus:arcane_singularity_focus": [
+      {
+        "amount": 224,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 160,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:potentia"
+      }
+    ],
+    "arcane_terminus:causality_collapser_pearl": [
+      {
+        "amount": 192,
+        "aspect": "arcane_terminus:terminus"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 112,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "arcane_terminus:cosmic_neutronium_essentia_smeltery": [
+      {
+        "amount": 256,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 192,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 144,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 16,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 32,
+        "aspect": "arcane_terminus:terminus"
+      }
+    ],
+    "arcane_terminus:crystal_matrix_jar": [
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "arcane_terminus:crystal_matrix_plate": [
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "arcane_terminus:crystal_matrix_wand_cap": [
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 144,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 8,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:devourer_chest": [
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 16,
+        "aspect": "arcane_terminus:terminus"
+      }
+    ],
+    "arcane_terminus:erudite_matrix": [
+      {
+        "amount": 256,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:extremely_primordial_pearl": [
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:aer"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:auram"
+      }
+    ],
+    "arcane_terminus:finger_caps_crystal_matrix": [
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:motus"
+      }
+    ],
+    "arcane_terminus:finger_caps_infinity": [
+      {
+        "amount": 81,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 45,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 27,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:motus"
+      }
+    ],
+    "arcane_terminus:finger_caps_neutronium": [
+      {
+        "amount": 81,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 18,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:motus"
+      }
+    ],
+    "arcane_terminus:focus_setting_crystal_matrix": [
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:vinculum"
+      }
+    ],
+    "arcane_terminus:focus_setting_infinity": [
+      {
+        "amount": 81,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 45,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 27,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:vinculum"
+      }
+    ],
+    "arcane_terminus:focus_setting_neutronium": [
+      {
+        "amount": 81,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 18,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:vinculum"
+      }
+    ],
+    "arcane_terminus:halahala_urn": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:vitium"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:permutatio"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:terminus"
+      },
+      {
+        "amount": 32,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:infinitus_collector": [
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 16,
+        "aspect": "arcane_terminus:spatiotempus"
+      }
+    ],
+    "arcane_terminus:infinitus_collector_compact": [
+      {
+        "amount": 144,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:vinculum"
+      },
+      {
+        "amount": 12,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:infinitus_collector_dense": [
+      {
+        "amount": 240,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:vinculum"
+      },
+      {
+        "amount": 32,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:infinitus_collector_endless": [
+      {
+        "amount": 384,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 192,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 160,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 144,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:lux"
+      }
+    ],
+    "arcane_terminus:infinitus_crystal": [
+      {
+        "amount": 15,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 10,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "arcane_terminus:infinity_charger": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:infinity_jar": [
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 32,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:infinity_plate": [
+      {
+        "amount": 81,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 45,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 27,
+        "aspect": "thaumaturge:ordo"
+      }
+    ],
+    "arcane_terminus:infinity_scribing_tools": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:permutatio"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 28,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:infinity_wand_cap": [
+      {
+        "amount": 240,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 128,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 88,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:spatiotempus"
+      }
+    ],
+    "arcane_terminus:inter_crystal_matrix_wand_cap": [
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:instrumentum"
+      }
+    ],
+    "arcane_terminus:iridescent_white_hole": [
+      {
+        "amount": 320,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 256,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 224,
+        "aspect": "thaumaturge:lux"
+      },
+      {
+        "amount": 192,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:motus"
+      }
+    ],
+    "arcane_terminus:lethe_water": [
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 8,
+        "aspect": "arcane_terminus:terminus"
+      }
+    ],
+    "arcane_terminus:limit_alchemical_construct": [
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 72,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 12,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:limit_frame": [
+      {
+        "amount": 240,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:praemunio"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:machina"
+      }
+    ],
+    "arcane_terminus:limit_matrix": [
+      {
+        "amount": 256,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:vinculum"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "arcane_terminus:magic_circuit_inlay_crystal_matrix": [
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "arcane_terminus:magic_circuit_inlay_infinity": [
+      {
+        "amount": 81,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 45,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 27,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "arcane_terminus:magic_circuit_inlay_neutronium": [
+      {
+        "amount": 81,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 18,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "arcane_terminus:myriad_thaumatorium": [
+      {
+        "amount": 224,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 128,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:neutron_plate": [
+      {
+        "amount": 81,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 18,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "arcane_terminus:neutronium_alembic": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 144,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 112,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:vinculum"
+      }
+    ],
+    "arcane_terminus:neutronium_crucible": [
+      {
+        "amount": 224,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 160,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:vinculum"
+      }
+    ],
+    "arcane_terminus:neutronium_jar": [
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 16,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "arcane_terminus:neutronium_wand_rod": [
+      {
+        "amount": 320,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 240,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 144,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:nine_realms_furnace": [
+      {
+        "amount": 432,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 320,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:terminus"
+      }
+    ],
+    "arcane_terminus:node_anchor": [
+      {
+        "amount": 224,
+        "aspect": "thaumaturge:vinculum"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 160,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 16,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:omniseal": [
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "arcane_terminus:origin_jar": [
+      {
+        "amount": 256,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 240,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "arcane_terminus:primordial_infusion_pillar": [
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:auram"
+      }
+    ],
+    "arcane_terminus:primordial_stone": [
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:auram"
+      }
+    ],
+    "arcane_terminus:pulvis_philosophorum": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:permutatio"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:desiderium"
+      }
+    ],
+    "arcane_terminus:sibyl_leaf": [
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:lux"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 16,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:blaze_axe": [
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:aversio"
+      }
+    ],
+    "avaritia:blaze_bow": [
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:potentia"
+      }
+    ],
+    "avaritia:blaze_cube": [
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:mortuus"
+      },
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "avaritia:blaze_cube_block": [
+      {
+        "amount": 432,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 216,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 108,
+        "aspect": "thaumaturge:mortuus"
+      },
+      {
+        "amount": 72,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "avaritia:blaze_hoe": [
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:spiritus"
+      }
+    ],
+    "avaritia:blaze_pickaxe": [
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 72,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "avaritia:blaze_shovel": [
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:permutatio"
+      }
+    ],
+    "avaritia:blaze_sword": [
+      {
+        "amount": 92,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:mortuus"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:potentia"
+      }
+    ],
+    "avaritia:compressed_chest": [
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 16,
+        "aspect": "arcane_terminus:spatiotempus"
+      }
+    ],
+    "avaritia:compressed_crafting_table": [
+      {
+        "amount": 180,
+        "aspect": "thaumaturge:fabrico"
+      }
+    ],
+    "avaritia:cosmic_meatballs": [
+      {
+        "amount": 72,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 12,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:crystal_axe": [
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 72,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 32,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:crystal_bow": [
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:crystal_hoe": [
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 72,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 56,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:crystal_matrix": [
+      {
+        "amount": 486,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 324,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 216,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 216,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 108,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "avaritia:crystal_matrix_ingot": [
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "avaritia:crystal_pickaxe": [
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 72,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 32,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:crystal_shovel": [
+      {
+        "amount": 72,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 56,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 16,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:crystal_sword": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:dense_neutron_collector": [
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:dense_neutron_compressor": [
+      {
+        "amount": 144,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:denser_neutron_collector": [
+      {
+        "amount": 224,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 112,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:denser_neutron_compressor": [
+      {
+        "amount": 240,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 192,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:densest_neutron_collector": [
+      {
+        "amount": 384,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 256,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 256,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:densest_neutron_compressor": [
+      {
+        "amount": 400,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 320,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 384,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 160,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:diamond_lattice": [
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "avaritia:diamond_lattice_block": [
+      {
+        "amount": 324,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 216,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 108,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "avaritia:double_compressed_crafting_table": [
+      {
+        "amount": 1620,
+        "aspect": "thaumaturge:fabrico"
+      }
+    ],
+    "avaritia:end_crafting_table": [
+      {
+        "amount": 256,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:vitreus"
+      }
+    ],
+    "avaritia:endest_pearl": [
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 32,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 32,
+        "aspect": "arcane_terminus:terminus"
+      }
+    ],
+    "avaritia:endless_cake": [
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 28,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 16,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:enhancement_core": [
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 16,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:eternal_singularity": [
+      {
+        "amount": 192,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 128,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:terminus"
+      }
+    ],
+    "avaritia:extreme_anvil": [
+      {
+        "amount": 320,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 240,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:extreme_crafting_table": [
+      {
+        "amount": 384,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 80,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:extreme_smithing_table": [
+      {
+        "amount": 320,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 240,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 80,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:forge_energy": [
+      {
+        "aspect": "thaumaturge:potentia"
+      }
+    ],
+    "avaritia:full_matter_cluster": [
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "avaritia:infinity": [
+      {
+        "amount": 729,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 486,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 405,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 243,
+        "aspect": "thaumaturge:ordo"
+      }
+    ],
+    "avaritia:infinity_axe": [
+      {
+        "amount": 208,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 144,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 112,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 112,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_boots": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:praemunio"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:aer"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 80,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_bow": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 80,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_bucket": [
+      {
+        "amount": 256,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 128,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_catalyst": [
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:alkimia"
+      },
+      {
+        "amount": 56,
+        "aspect": "thaumaturge:permutatio"
+      },
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_chest": [
+      {
+        "amount": 320,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 192,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 80,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:vinculum"
+      }
+    ],
+    "avaritia:infinity_chestplate": [
+      {
+        "amount": 384,
+        "aspect": "thaumaturge:praemunio"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 192,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 192,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_clock": [
+      {
+        "amount": 384,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 144,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_crossbow": [
+      {
+        "amount": 224,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_elytra": [
+      {
+        "amount": 320,
+        "aspect": "thaumaturge:volatus"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:aer"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 112,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_helmet": [
+      {
+        "amount": 256,
+        "aspect": "thaumaturge:praemunio"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:aer"
+      },
+      {
+        "amount": 128,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 152,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_hoe": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 224,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 104,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_ingot": [
+      {
+        "amount": 81,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 45,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 27,
+        "aspect": "thaumaturge:ordo"
+      }
+    ],
+    "avaritia:infinity_mace": [
+      {
+        "amount": 144,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 32,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 12,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_nugget": [
+      {
+        "amount": 9,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 6,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 5,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 3,
+        "aspect": "thaumaturge:ordo"
+      }
+    ],
+    "avaritia:infinity_pants": [
+      {
+        "amount": 288,
+        "aspect": "thaumaturge:praemunio"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 160,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 128,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_pickaxe": [
+      {
+        "amount": 224,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 144,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:desiderium"
+      },
+      {
+        "amount": 128,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 128,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_ring": [
+      {
+        "amount": 320,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:alienis"
+      },
+      {
+        "amount": 160,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 192,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:vinculum"
+      }
+    ],
+    "avaritia:infinity_shield": [
+      {
+        "amount": 384,
+        "aspect": "thaumaturge:praemunio"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_shovel": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 144,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 80,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:terminus"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 104,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_sword": [
+      {
+        "amount": 392,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 256,
+        "aspect": "arcane_terminus:terminus"
+      },
+      {
+        "amount": 160,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 128,
+        "aspect": "arcane_terminus:infinitas"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:perditio"
+      }
+    ],
+    "avaritia:infinity_totem": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:spiritus"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:praemunio"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:mortuus"
+      },
+      {
+        "amount": 32,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_trident": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:aversio"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:vinculum"
+      },
+      {
+        "amount": 64,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 56,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_umbrella": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:aer"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:lux"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 80,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:infinity_upgrade": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 160,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 128,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "avaritia:matter_cluster": [
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 8,
+        "aspect": "arcane_terminus:spatiotempus"
+      }
+    ],
+    "avaritia:nether_crafting_table": [
+      {
+        "amount": 224,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:mortuus"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:praecantatio"
+      }
+    ],
+    "avaritia:neutron": [
+      {
+        "amount": 729,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 324,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 162,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "avaritia:neutron_collector": [
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "amount": 16,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:neutron_compressor": [
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 24,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:neutron_gear": [
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 72,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 96,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:ordo"
+      }
+    ],
+    "avaritia:neutron_horse_armor": [
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:praemunio"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 72,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:bestia"
+      }
+    ],
+    "avaritia:neutron_ingot": [
+      {
+        "amount": 81,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 18,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "avaritia:neutron_nugget": [
+      {
+        "amount": 9,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:terra"
+      }
+    ],
+    "avaritia:neutron_pile": [
+      {
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:neutron_ring": [
+      {
+        "amount": 160,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:vinculum"
+      },
+      {
+        "amount": 56,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "avaritia:neutron_wolf_armor": [
+      {
+        "amount": 112,
+        "aspect": "thaumaturge:praemunio"
+      },
+      {
+        "amount": 56,
+        "aspect": "thaumaturge:bestia"
+      },
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:gelum"
+      }
+    ],
+    "avaritia:record_fragment": [
+      {
+        "amount": 8,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 4,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:refined_coal": [
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 36,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 4,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:refined_coal_block": [
+      {
+        "amount": 360,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 324,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 36,
+        "aspect": "arcane_terminus:cosmos"
+      }
+    ],
+    "avaritia:sculk_crafting_table": [
+      {
+        "amount": 192,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:sensus"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:mortuus"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:tenebrae"
+      }
+    ],
+    "avaritia:side_config_card": [
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:cognitio"
+      },
+      {
+        "amount": 20,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:metallum"
+      }
+    ],
+    "avaritia:singularity": [
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 16,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 8,
+        "aspect": "arcane_terminus:terminus"
+      }
+    ],
+    "avaritia:soul_farmland": [
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 40,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 32,
+        "aspect": "thaumaturge:spiritus"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:victus"
+      }
+    ],
+    "avaritia:star_fuel": [
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 54,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 48,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 12,
+        "aspect": "arcane_terminus:spatiotempus"
+      }
+    ],
+    "avaritia:star_fuel_block": [
+      {
+        "amount": 486,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 486,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 432,
+        "aspect": "arcane_terminus:cosmos"
+      },
+      {
+        "amount": 108,
+        "aspect": "arcane_terminus:spatiotempus"
+      }
+    ],
+    "avaritia:tesseract": [
+      {
+        "amount": 192,
+        "aspect": "arcane_terminus:spatiotempus"
+      },
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:vinculum"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:motus"
+      },
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:machina"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:vacuos"
+      }
+    ],
+    "avaritia:ultimate_stew": [
+      {
+        "amount": 80,
+        "aspect": "thaumaturge:victus"
+      },
+      {
+        "amount": 72,
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 24,
+        "aspect": "thaumaturge:aqua"
+      }
+    ],
+    "avaritia:upgrade_smithing_template": [
+      {
+        "amount": 128,
+        "aspect": "thaumaturge:fabrico"
+      },
+      {
+        "amount": 96,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 64,
+        "aspect": "thaumaturge:instrumentum"
+      },
+      {
+        "amount": 48,
+        "aspect": "thaumaturge:metallum"
+      },
+      {
+        "amount": 20,
+        "aspect": "arcane_terminus:infinitas"
+      }
+    ],
+    "thaumaturge:jar_creative": [
+      {
+        "amount": 2,
+        "aspect": "thaumaturge:vitreus"
+      },
+      {
+        "aspect": "thaumaturge:herba"
+      },
+      {
+        "amount": 31,
+        "aspect": "thaumaturge:praecantatio"
+      },
+      {
+        "amount": 30,
+        "aspect": "thaumaturge:aer"
+      },
+      {
+        "amount": 30,
+        "aspect": "thaumaturge:ignis"
+      },
+      {
+        "amount": 30,
+        "aspect": "thaumaturge:aqua"
+      },
+      {
+        "amount": 30,
+        "aspect": "thaumaturge:terra"
+      },
+      {
+        "amount": 30,
+        "aspect": "thaumaturge:ordo"
+      },
+      {
+        "amount": 30,
+        "aspect": "thaumaturge:perditio"
+      },
+      {
+        "amount": 15,
+        "aspect": "thaumaturge:potentia"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:auram"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:vacuos"
+      },
+      {
+        "amount": 12,
+        "aspect": "thaumaturge:alienis"
+      }
+    ]
+  }
+}

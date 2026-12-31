@@ -1,9 +1,0 @@
-{
-  "model": {
-    "type": "minecraft:special",
-    "base": "thaumicavaritia:block/node_anchor",
-    "model": {
-      "type": "thaumicavaritia:node_anchor"
-    }
-  }
-}

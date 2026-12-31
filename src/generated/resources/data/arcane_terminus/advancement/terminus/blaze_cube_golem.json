@@ -1,0 +1,46 @@
+{
+  "parent": "arcane_terminus:terminus/omniseal",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "thaumaturge:golem",
+            "predicates": {
+              "arcane_terminus:golem_material": "arcane_terminus:blaze_cube"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.blaze_cube_golem.desc"
+    },
+    "icon": {
+      "components": {
+        "thaumaturge:golem_properties": {
+          "addon": "thaumaturge:none",
+          "arms": "thaumaturge:basic",
+          "head": "thaumaturge:basic",
+          "legs": "thaumaturge:walker",
+          "material": "arcane_terminus:blaze_cube"
+        }
+      },
+      "count": 1,
+      "id": "thaumaturge:golem"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.blaze_cube_golem"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

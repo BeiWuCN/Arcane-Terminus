@@ -1,0 +1,9 @@
+{
+  "displayName": "singularity.arcane_terminus.thaumium",
+  "ingredient": {
+    "item": "thaumaturge:ingot_thaumium"
+  },
+  "name": "arcane_terminus:thaumium",
+  "overlayColor": 10247636,
+  "underlayColor": 4866170
+}

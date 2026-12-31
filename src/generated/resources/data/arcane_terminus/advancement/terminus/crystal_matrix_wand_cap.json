@@ -1,0 +1,34 @@
+{
+  "parent": "arcane_terminus:terminus/extremely_primordial_pearl",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane_terminus:crystal_matrix_wand_cap"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.crystal_matrix_wand_cap.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:crystal_matrix_wand_cap"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.crystal_matrix_wand_cap"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

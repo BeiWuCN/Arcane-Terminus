@@ -1,0 +1,35 @@
+{
+  "parent": "arcane_terminus:terminus/crystal_matrix_jar",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "location": [
+          {
+            "block": "arcane_terminus:neutronium_jar",
+            "condition": "minecraft:block_state_property"
+          }
+        ]
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.neutronium_jar.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:neutronium_jar"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.neutronium_jar"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

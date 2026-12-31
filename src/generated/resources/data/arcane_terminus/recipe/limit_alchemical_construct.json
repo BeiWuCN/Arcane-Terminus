@@ -1,0 +1,52 @@
+{
+  "type": "avaritia:shaped_table",
+  "key": {
+    "A": {
+      "item": "thaumaturge:advanced_alchemical_construct"
+    },
+    "B": {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:brass"
+      },
+      "items": "avaritia:singularity"
+    },
+    "C": {
+      "item": "arcane_terminus:crystal_matrix_plate"
+    },
+    "F": {
+      "item": "arcane_terminus:limit_frame"
+    },
+    "G": {
+      "item": "avaritia:neutron_gear"
+    },
+    "N": {
+      "item": "arcane_terminus:neutron_plate"
+    },
+    "T": {
+      "item": "thaumaturge:tube"
+    },
+    "V": {
+      "item": "thaumaturge:tube_valve"
+    },
+    "X": {
+      "item": "arcane_terminus:infinitus_crystal"
+    }
+  },
+  "pattern": [
+    "GNNNVNNNG",
+    "NCCCTCCCN",
+    "NCTTATTCN",
+    "NCTFXFTCN",
+    "VTAXBXATV",
+    "NCTFXFTCN",
+    "NCTTATTCN",
+    "NCCCTCCCN",
+    "GNNNVNNNG"
+  ],
+  "result": {
+    "count": 2,
+    "id": "arcane_terminus:limit_alchemical_construct"
+  },
+  "tier": 4
+}

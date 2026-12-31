@@ -1,0 +1,36 @@
+{
+  "parent": "arcane_terminus:terminus/omniseal",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "location": [
+          {
+            "block": "arcane_terminus:devourer_chest",
+            "condition": "minecraft:block_state_property"
+          }
+        ]
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.devourer_chest.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:devourer_chest"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.devourer_chest"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

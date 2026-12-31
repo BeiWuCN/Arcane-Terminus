@@ -1,0 +1,35 @@
+{
+  "parent": "arcane_terminus:terminus/infinitus_collector",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane_terminus:infinitus_crystal"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.infinitus_crystal.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:infinitus_crystal"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.infinitus_crystal"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

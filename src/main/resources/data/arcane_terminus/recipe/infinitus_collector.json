@@ -1,0 +1,25 @@
+{
+  "type": "avaritia:extreme_smithing",
+  "template": {
+    "item": "avaritia:upgrade_smithing_template"
+  },
+  "base": {
+    "item": "avaritia:neutron_collector"
+  },
+  "addition": [
+    {
+      "item": "arcane_terminus:extremely_primordial_pearl"
+    },
+    {
+      "item": "arcane_terminus:limit_frame"
+    },
+    {
+      "item": "avaritia:full_matter_cluster"
+    }
+  ],
+  "result": {
+    "id": "arcane_terminus:infinitus_collector",
+    "count": 1
+  }
+}
+

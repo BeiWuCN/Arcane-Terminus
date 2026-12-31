@@ -1,0 +1,49 @@
+{
+  "type": "avaritia:shaped_table",
+  "key": {
+    "B": {
+      "item": "avaritia:crystal_matrix"
+    },
+    "C": {
+      "item": "avaritia:crystal_matrix_ingot"
+    },
+    "G": {
+      "item": "thaumaturge:mirrored_glass"
+    },
+    "L": {
+      "item": "avaritia:diamond_lattice_block"
+    },
+    "P": {
+      "item": "arcane_terminus:crystal_matrix_plate"
+    },
+    "Q": {
+      "item": "thaumaturge:quicksilver"
+    },
+    "S": {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:thaumium"
+      },
+      "items": "avaritia:singularity"
+    },
+    "V": {
+      "item": "thaumaturge:wand_cap_void"
+    }
+  },
+  "pattern": [
+    "BCCP     ",
+    "CBGGCL   ",
+    "CGGQQPL  ",
+    "PGQSBGPL ",
+    " CQBVGCPL",
+    " LPGGGCPL",
+    "  LPCCP  ",
+    "   LPP   ",
+    "    LL   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:inter_crystal_matrix_wand_cap"
+  },
+  "tier": 4
+}

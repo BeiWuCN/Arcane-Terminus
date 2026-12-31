@@ -1,0 +1,67 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "casters_gauntlet"
+    }
+  ],
+  "category": "casters_gauntlet:casters_gauntlet",
+  "name": "item.arcane_terminus.infinity_gauntlet",
+  "parents": [
+    "arcane_terminus:neutronium_gauntlet",
+    "~arcane_terminus:limit_matrix"
+  ],
+  "column": 12,
+  "row": 0,
+  "icons": [
+    "arcane_terminus:finger_caps_infinity"
+  ],
+  "stages": [
+    {
+      "text": "research.arcane_terminus.infinity_gauntlet.notes",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "casters_gauntlet:casters_gauntlet",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.arcane_terminus.infinity_gauntlet.stage_0",
+      "recipes": [
+        "arcane_terminus:focus_setting_infinity",
+        "arcane_terminus:finger_caps_infinity",
+        "arcane_terminus:magic_circuit_inlay_infinity",
+        "arcane_terminus:infinity_gauntlet"
+      ]
+    }
+  ],
+  "complexity": 2,
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:motus",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:vinculum",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "arcane_terminus:terminus/limit_infusion_altar",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "location": [
+          {
+            "block": "arcane_terminus:halahala_urn",
+            "condition": "minecraft:block_state_property"
+          }
+        ]
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.halahala_urn.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:halahala_urn"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.halahala_urn"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

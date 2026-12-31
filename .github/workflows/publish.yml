@@ -1,0 +1,72 @@
+name: Publish to CurseForge
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: GitHub release tag
+        required: true
+        type: string
+      validate_only:
+        description: Validate without uploading
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ inputs.tag || github.event.release.tag_name }}
+    steps:
+      - name: Check release and download its JAR
+        id: release
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v([0-9.]+-(alpha|beta|release|hotfix))-(1\.21\.1)$ ]]
+          version=${BASH_REMATCH[1]}
+          channel=${BASH_REMATCH[2]}
+          game=${BASH_REMATCH[3]}
+          gh release view "$TAG" --json body,isPrerelease,isDraft > release.json
+          jq -e '.isDraft == false' release.json
+          if [[ "$channel" == hotfix ]]; then
+            channel=$(jq -r 'if .isPrerelease then "beta" else "release" end' release.json)
+          fi
+          if [[ "$channel" == release ]]; then
+            jq -e '.isPrerelease == false' release.json
+          else
+            jq -e '.isPrerelease == true' release.json
+          fi
+          jq -r .body release.json > changelog.md
+          gh release download "$TAG" -p "arcane_terminus-$version-NeoForge-$game.jar"
+          unzip -p "arcane_terminus-$version-NeoForge-$game.jar" META-INF/neoforge.mods.toml | grep -F "version=\"$version\""
+          echo "channel=$channel" >> "$GITHUB_OUTPUT"
+          echo "game=$game" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Publish to CurseForge
+        if: ${{ github.event_name == 'release' || inputs.validate_only == false }}
+        uses: Kira-NT/mc-publish@v3
+        with:
+          curseforge-id: 1892581
+          curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
+          files: arcane_terminus-*.jar
+          name: Arcane Terminus ${{ steps.release.outputs.version }} - Minecraft ${{ steps.release.outputs.game }} NeoForge
+          version: ${{ env.TAG }}
+          version-type: ${{ steps.release.outputs.channel }}
+          changelog-file: changelog.md
+          game-versions: ${{ steps.release.outputs.game }}
+          loaders: neoforge
+          java: 21
+          environment: client | server
+          dependencies: |
+            thaumaturge(required){curseforge:1628024}
+            avaritia(required){curseforge:623969}
+            casters_gauntlet(optional){curseforge:1775220}

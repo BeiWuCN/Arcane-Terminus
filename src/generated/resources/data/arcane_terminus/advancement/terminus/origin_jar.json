@@ -1,0 +1,35 @@
+{
+  "parent": "arcane_terminus:terminus/limit_infusion_altar",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane_terminus:origin_jar"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.origin_jar.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:origin_jar"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.origin_jar"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

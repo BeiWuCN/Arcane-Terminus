@@ -1,0 +1,12 @@
+{
+  "type": "arcane_terminus:pulvis_dust_trigger_multiblock",
+  "blueprint": "arcane_terminus:myriad_thaumatorium",
+  "research": {
+    "entry": "arcane_terminus:myriad_thaumatorium",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:myriad_thaumatorium"
+  }
+}

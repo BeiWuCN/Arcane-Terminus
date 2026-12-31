@@ -1,0 +1,39 @@
+{
+  "parent": "arcane_terminus:block/cosmic_neutronium_essentia_smeltery_off",
+  "textures": {
+    "north": "arcane_terminus:block/cosmic_neutronium_essentia_smeltery_front_on"
+  },
+  "elements": [
+    {"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#up","cullface":"up"},"down":{"texture":"#down","cullface":"down"}}},
+    {"from":[0,8,0],"to":[16,16,16],"faces":{"east":{"texture":"#east","cullface":"east","uv":[0,0,16,8]}}},
+    {"from":[0,4,12],"to":[16,8,16],"shade":false,"faces":{"east":{"texture":"#east","cullface":"east","uv":[0,8,4,12],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[0,4,4],"to":[16,8,12],"faces":{"east":{"texture":"#east","cullface":"east","uv":[4,8,12,12]}}},
+    {"from":[0,4,0],"to":[16,8,4],"shade":false,"faces":{"east":{"texture":"#east","cullface":"east","uv":[12,8,16,12],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[0,0,0],"to":[16,4,16],"shade":false,"faces":{"east":{"texture":"#east","cullface":"east","uv":[0,12,16,16],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[0,8,0],"to":[16,16,16],"faces":{"west":{"texture":"#west","cullface":"west","uv":[0,0,16,8]}}},
+    {"from":[0,4,0],"to":[16,8,4],"shade":false,"faces":{"west":{"texture":"#west","cullface":"west","uv":[0,8,4,12],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[0,4,4],"to":[16,8,12],"faces":{"west":{"texture":"#west","cullface":"west","uv":[4,8,12,12]}}},
+    {"from":[0,4,12],"to":[16,8,16],"shade":false,"faces":{"west":{"texture":"#west","cullface":"west","uv":[12,8,16,12],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[0,0,0],"to":[16,4,16],"shade":false,"faces":{"west":{"texture":"#west","cullface":"west","uv":[0,12,16,16],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[0,8,0],"to":[16,16,16],"faces":{"south":{"texture":"#south","cullface":"south","uv":[0,0,16,8]}}},
+    {"from":[0,4,0],"to":[4,8,16],"shade":false,"faces":{"south":{"texture":"#south","cullface":"south","uv":[0,8,4,12],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[4,4,0],"to":[12,8,16],"faces":{"south":{"texture":"#south","cullface":"south","uv":[4,8,12,12]}}},
+    {"from":[12,4,0],"to":[16,8,16],"shade":false,"faces":{"south":{"texture":"#south","cullface":"south","uv":[12,8,16,12],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[0,0,0],"to":[16,4,16],"shade":false,"faces":{"south":{"texture":"#south","cullface":"south","uv":[0,12,16,16],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[0,11,0],"to":[16,16,16],"faces":{"north":{"texture":"#north","cullface":"north","uv":[0,0,16,5]}}},
+    {"from":[11,8,0],"to":[16,11,16],"faces":{"north":{"texture":"#north","cullface":"north","uv":[0,5,5,8]}}},
+    {"from":[9,8,0],"to":[11,11,16],"shade":false,"faces":{"north":{"texture":"#north","cullface":"north","uv":[5,5,7,8],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[7,8,0],"to":[9,11,16],"faces":{"north":{"texture":"#north","cullface":"north","uv":[7,5,9,8]}}},
+    {"from":[5,8,0],"to":[7,11,16],"shade":false,"faces":{"north":{"texture":"#north","cullface":"north","uv":[9,5,11,8],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[0,8,0],"to":[5,11,16],"faces":{"north":{"texture":"#north","cullface":"north","uv":[11,5,16,8]}}},
+    {"from":[12,4,0],"to":[16,8,16],"shade":false,"faces":{"north":{"texture":"#north","cullface":"north","uv":[0,8,4,12],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[11,5,0],"to":[12,8,16],"faces":{"north":{"texture":"#north","cullface":"north","uv":[4,8,5,11]}}},
+    {"from":[9,5,0],"to":[11,8,16],"shade":false,"faces":{"north":{"texture":"#north","cullface":"north","uv":[5,8,7,11],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[7,5,0],"to":[9,8,16],"faces":{"north":{"texture":"#north","cullface":"north","uv":[7,8,9,11]}}},
+    {"from":[5,5,0],"to":[7,8,16],"shade":false,"faces":{"north":{"texture":"#north","cullface":"north","uv":[9,8,11,11],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[4,5,0],"to":[5,8,16],"faces":{"north":{"texture":"#north","cullface":"north","uv":[11,8,12,11]}}},
+    {"from":[4,4,0],"to":[12,5,16],"faces":{"north":{"texture":"#north","cullface":"north","uv":[4,11,12,12]}}},
+    {"from":[0,4,0],"to":[4,8,16],"shade":false,"faces":{"north":{"texture":"#north","cullface":"north","uv":[12,8,16,12],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[0,0,0],"to":[16,4,16],"shade":false,"faces":{"north":{"texture":"#north","cullface":"north","uv":[0,12,16,16],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}}
+  ]
+}

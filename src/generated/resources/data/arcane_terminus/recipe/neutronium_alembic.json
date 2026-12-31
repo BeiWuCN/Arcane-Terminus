@@ -1,0 +1,55 @@
+{
+  "type": "avaritia:shaped_table",
+  "key": {
+    "A": {
+      "item": "thaumaturge:alembic"
+    },
+    "B": {
+      "item": "avaritia:neutron"
+    },
+    "C": {
+      "item": "arcane_terminus:crystal_matrix_plate"
+    },
+    "F": {
+      "item": "thaumaturge:tube_filter"
+    },
+    "G": {
+      "item": "thaumaturge:mirrored_glass"
+    },
+    "L": {
+      "item": "arcane_terminus:limit_alchemical_construct"
+    },
+    "N": {
+      "item": "arcane_terminus:neutron_plate"
+    },
+    "R": {
+      "item": "thaumaturge:essentia_reservoir"
+    },
+    "T": {
+      "item": "thaumaturge:tube_oneway"
+    },
+    "V": {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:void"
+      },
+      "items": "avaritia:singularity"
+    }
+  },
+  "pattern": [
+    "   NTN   ",
+    " NNGFGNN ",
+    "NN  A  NN",
+    "NCCNGNCCN",
+    "LCG V GCL",
+    "NCCNGNCCN",
+    "NN  R  NN",
+    " NNGBGNN ",
+    "   NTN   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:neutronium_alembic"
+  },
+  "tier": 4
+}

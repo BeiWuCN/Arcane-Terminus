@@ -1,0 +1,35 @@
+{
+  "parent": "arcane_terminus:terminus/pulvis_philosophorum",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "location": [
+          {
+            "block": "arcane_terminus:cosmic_neutronium_essentia_smeltery",
+            "condition": "minecraft:block_state_property"
+          }
+        ]
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.cosmic_neutronium_essentia_smeltery.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:cosmic_neutronium_essentia_smeltery"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.cosmic_neutronium_essentia_smeltery"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,54 @@
+{
+  "parent": "arcane_terminus:terminus/infinity_wand_cap",
+  "criteria": {
+    "assemble": {
+      "conditions": {
+        "items": [
+          {
+            "components": {
+              "thaumaturge:wand_parts": {
+                "cap": "arcane_terminus:infinity",
+                "rod": "arcane_terminus:neutronium"
+              }
+            },
+            "items": "thaumaturge:wand"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.arcane_terminus.infinity_neutronium_wand.desc"
+    },
+    "frame": "challenge",
+    "icon": {
+      "components": {
+        "thaumaturge:wand_parts": {
+          "cap": "arcane_terminus:infinity",
+          "rod": "arcane_terminus:neutronium"
+        },
+        "thaumaturge:wand_vis": {
+          "thaumaturge:aer": 999999900,
+          "thaumaturge:aqua": 999999900,
+          "thaumaturge:ignis": 999999900,
+          "thaumaturge:ordo": 999999900,
+          "thaumaturge:perditio": 999999900,
+          "thaumaturge:terra": 999999900
+        }
+      },
+      "count": 1,
+      "id": "thaumaturge:wand"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.infinity_neutronium_wand"
+    }
+  },
+  "requirements": [
+    [
+      "assemble"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

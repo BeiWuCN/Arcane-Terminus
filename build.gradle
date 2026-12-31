@@ -15,7 +15,7 @@ group = mod_group_id
 sourceSets.main.resources {
     srcDir('src/generated/resources')
 
-    exclude("src/generated/**/.cache")
+    exclude(".cache/**")
 
     exclude { element ->
         element.file.path.replace('\\', '/').contains('/src/generated/resources/data/thaumaturgesdelight/thaumaturge/aspect/')
@@ -23,6 +23,7 @@ sourceSets.main.resources {
 }
 
 repositories {
+    mavenCentral()
     maven {
         name = 'JEI Maven'
         url = 'https://maven.blamejared.com/'
@@ -56,7 +57,7 @@ base {
     archivesName = mod_id
 }
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 neoForge {
     version = project.neo_version
@@ -64,23 +65,20 @@ neoForge {
     runs {
         client {
             client()
-            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            gameDirectory = project.file(providers.gradleProperty('clientDir').getOrElse('run'))
         }
 
         server {
             server()
+            gameDirectory = project.file(providers.gradleProperty('serverDir').getOrElse('run'))
             programArgument '--nogui'
-            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
-        }
-
-        gameTestServer {
-            type = "gameTestServer"
-            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }
 
         data {
-            clientData()
+            data()
+            gameDirectory = project.file('build/datagen')
             programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
+            programArguments.addAll '--existing-mod', 'avaritia', '--existing-mod', 'thaumaturge'
         }
 
         configureEach {
@@ -103,30 +101,48 @@ configurations {
 
 dependencies {
     // Lithostitched
-    implementation "maven.modrinth:lithostitched:${lithostitched_version}-neoforge-26.1"
+    implementation "maven.modrinth:lithostitched:${lithostitched_version}-neoforge-21.1"
 
     // Thaumaturge
     implementation "curse.maven:thaumaturge-1628024:${thaumaturge_id}"
 
     // Re:Avaritia
-    implementation "maven.modrinth:re-avaritia:26.1.2-${re_avaritia_version}-release"
+    implementation "maven.modrinth:re-avaritia:${re_avaritia_version}+neoforge-${minecraft_version}"
 
-
-    // Thaumaturge Additions
-    implementation "curse.maven:thaumaturge-additions-1748112:${thaumaturge_additions_id}"
+    // KubeJS
+    compileOnly "maven.modrinth:kubejs:GDXCpKlp"
+    compileOnly "maven.modrinth:rhino:SqkDvOLG"
 
     // JEI
     compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
     compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"
     compileOnly "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
-    runtimeOnly "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
 
     // Curios
     compileOnly "top.theillusivec4.curios:curios-neoforge:${curios_version}:api"
     runtimeOnly "top.theillusivec4.curios:curios-neoforge:${curios_version}"
 
     // Jade
-    implementation "maven.modrinth:jade:${jade_version}"
+    compileOnly "maven.modrinth:jade:${jade_version}"
+    if (!project.hasProperty('minimalRuntime')) {
+        runtimeOnly "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
+        runtimeOnly "maven.modrinth:jade:${jade_version}"
+        runtimeOnly "maven.modrinth:modern-ui:${modernui_version}"
+        // Optional integration pack; none of these become addon hard dependencies.
+        def clientMods = file(providers.gradleProperty('clientDir').getOrElse('run') + '/mods')
+        if (fileTree(clientMods) { include 'thaumicenergisticsce-*.jar' }.isEmpty()) {
+            runtimeOnly "curse.maven:thaumic-energistics-ce-1731454:10403787"
+        }
+        runtimeOnly "maven.modrinth:ae2:${ae2_version}"
+        runtimeOnly "maven.modrinth:guideme:${guideme_version}"
+        runtimeOnly "maven.modrinth:patchouli:${patchouli_version}"
+        runtimeOnly "maven.modrinth:7tEfOcA7:${mezz_config_modrinth_id}"
+        runtimeOnly "curse.maven:botania-revived-1725641:10478168"
+        runtimeOnly "curse.maven:forgotten-relics-plus-1738718:10082735"
+        runtimeOnly "curse.maven:thaumaturge-casters-gauntlet-1775220:9817629"
+        runtimeOnly "maven.modrinth:terrablender:6e8GCrLb"
+    }
+    compileOnly "org.jspecify:jspecify:1.0.0"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
@@ -141,8 +157,7 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             mod_authors                  : mod_authors,
             mod_description              : mod_description,
             re_avaritia_version          : re_avaritia_version,
-            thaumaturge_version          : thaumaturge_version,
-            thaumaturge_additions_version: thaumaturge_additions_version
+            thaumaturge_version          : thaumaturge_version
     ]
     inputs.properties replaceProperties
     expand replaceProperties
@@ -160,14 +175,13 @@ publishing {
     }
     repositories {
         maven {
-            url "file://${project.projectDir}/repo"
+            url = "file://${project.projectDir}/repo"
         }
     }
 }
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
-    options.compilerArgs << '-Xlint:-removal'
 }
 
 idea {

@@ -1,0 +1,107 @@
+{
+  "category": "arcane_terminus:arcane_terminus",
+  "name": "research.arcane_terminus.akashic_record.title",
+  "parents": [
+    "thaumaturge:unlock_alchemy",
+    "thaumaturge:unlock_artifice",
+    "thaumaturge:unlock_auromancy",
+    "thaumaturge:unlock_eldritch",
+    "thaumaturge:unlock_golemancy",
+    "thaumaturge:unlock_infusion"
+  ],
+  "column": -12,
+  "row": 0,
+  "meta": [
+    "spiky",
+    "hidden"
+  ],
+  "icons": [
+    "arcane_terminus:akashic_record"
+  ],
+  "stages": [
+    {
+      "text": "research.arcane_terminus.akashic_record.stage_0",
+      "obtain": [
+        {
+          "items": [
+            "thaumaturge:primordial_pearl"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "avaritia:infinity_catalyst"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "minecraft:paper"
+          ],
+          "amount": 1
+        }
+      ],
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "arcane_terminus:arcane_terminus",
+          "amount": 1
+        }
+      ],
+      "warp": 5
+    },
+    {
+      "text": "research.arcane_terminus.akashic_record.stage_1",
+      "recipes": [
+        "arcane_terminus:infusion/akashic_record"
+      ],
+      "craft": [
+        {
+          "items": [
+            "arcane_terminus:akashic_record"
+          ],
+          "amount": 1
+        }
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:aqua",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:cognitio",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:desiderium",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:motus",
+      "amount": 1
+    }
+  ],
+  "complexity": 2
+}

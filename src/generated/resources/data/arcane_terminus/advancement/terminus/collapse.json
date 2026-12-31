@@ -1,0 +1,27 @@
+{
+  "parent": "arcane_terminus:terminus/causality_collapser_pearl",
+  "criteria": {
+    "collapse": {
+      "trigger": "arcane_terminus:collapse"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.arcane_terminus.collapse.desc"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:causality_collapser_pearl"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.collapse"
+    }
+  },
+  "requirements": [
+    [
+      "collapse"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

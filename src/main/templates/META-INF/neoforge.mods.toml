@@ -1,5 +1,7 @@
+modLoader="javafml"
+loaderVersion="[4,)"
 license = "${mod_license}"
-issueTrackerURL = "https://github.com/BeiWuCN/Thaumic-Avaritia/issues"
+issueTrackerURL = "https://github.com/BeiWuCN/Arcane-Terminus/issues"
 
 [[mods]]
 modId = "${mod_id}"
@@ -8,7 +10,7 @@ displayName = "${mod_name}"
 logoFile = "logo.png"
 authors = "${mod_authors}"
 description = "${mod_description}"
-displayURL = "https://www.curseforge.com/minecraft/mc-mods/thaumic-avaritia"
+displayURL = "https://www.curseforge.com/minecraft/mc-mods/arcane-terminus"
 
 [[mixins]]
 config = "${mod_id}.mixins.json"
@@ -42,8 +44,8 @@ ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.${ mod_id }]]
-modId = "thaumaturgeadditions"
-type = "required"
-versionRange = "[${thaumaturge_additions_version},)"
-ordering = "NONE"
+modId = "casters_gauntlet"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
 side = "BOTH"

@@ -1,0 +1,69 @@
+{
+  "category": "arcane_terminus:arcane_terminus",
+  "name": "block.arcane_terminus.infinity_jar",
+  "parents": [
+    "arcane_terminus:neutronium_jar",
+    "~arcane_terminus:limit_matrix",
+    "~arcane_terminus:infinity_plate"
+  ],
+  "column": -6,
+  "row": -8,
+  "icons": [
+    "arcane_terminus:infinity_jar"
+  ],
+  "stages": [
+    {
+      "text": "research.arcane_terminus.infinity_jar.notes",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "arcane_terminus:arcane_terminus",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "arcane_terminus:neutronium_jar"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "arcane_terminus:infinity_plate"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.arcane_terminus.infinity_jar.stage_0",
+      "recipes": [
+        "arcane_terminus:infusion/infinity_jar"
+      ]
+    }
+  ],
+  "complexity": 3,
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:vinculum",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:vitreus",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:alkimia",
+      "amount": 1
+    }
+  ]
+}

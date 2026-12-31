@@ -1,0 +1,44 @@
+{
+  "background": "arcane_terminus:textures/gui/arcane_terminus.png",
+  "formula": [
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:alienis"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:metallum"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:machina"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:auram"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:vitium"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:tenebrae"
+    },
+    {
+      "amount": 100,
+      "aspect": "arcane_terminus:infinitas"
+    }
+  ],
+  "icon": "arcane_terminus:textures/item/akashic_record.png",
+  "index": 7,
+  "overlay_background": "arcane_terminus:textures/gui/arcane_terminus_stars.png"
+}

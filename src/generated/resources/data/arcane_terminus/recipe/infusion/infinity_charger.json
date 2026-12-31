@@ -1,0 +1,79 @@
+{
+  "type": "arcane_terminus:limit_matrix_infusion",
+  "aspects": [
+    {
+      "amount": 12000,
+      "aspect": "thaumaturge:auram"
+    },
+    {
+      "amount": 12000,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 6000,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 6000,
+      "aspect": "thaumaturge:motus"
+    },
+    {
+      "amount": 2000,
+      "aspect": "arcane_terminus:infinitas"
+    },
+    {
+      "amount": 5500,
+      "aspect": "arcane_terminus:cosmos"
+    },
+    {
+      "amount": 3500,
+      "aspect": "arcane_terminus:spatiotempus"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:machina"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:vinculum"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:arcane_workbench_charger"
+  },
+  "components": [
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "avaritia:infinity"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "thaumaturge:node_transducer"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "avaritia:infinity"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "thaumaturge:node_transducer"
+    }
+  ],
+  "instability": 8,
+  "research": {
+    "entry": "arcane_terminus:infinity_charger",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:infinity_charger"
+  }
+}

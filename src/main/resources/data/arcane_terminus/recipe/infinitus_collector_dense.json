@@ -1,0 +1,25 @@
+{
+  "type": "avaritia:extreme_smithing",
+  "template": {
+    "item": "avaritia:upgrade_smithing_template"
+  },
+  "base": {
+    "item": "arcane_terminus:infinitus_collector_compact"
+  },
+  "addition": [
+    {
+      "item": "avaritia:infinity"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "arcane_terminus:limit_alchemical_construct"
+    }
+  ],
+  "result": {
+    "id": "arcane_terminus:infinitus_collector_dense",
+    "count": 1
+  }
+}
+

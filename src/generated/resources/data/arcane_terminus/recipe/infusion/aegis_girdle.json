@@ -1,0 +1,83 @@
+{
+  "type": "arcane_terminus:limit_matrix_infusion",
+  "aspects": [
+    {
+      "amount": 12000,
+      "aspect": "thaumaturge:praemunio"
+    },
+    {
+      "amount": 6000,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:victus"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:vinculum"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 3000,
+      "aspect": "arcane_terminus:cosmos"
+    },
+    {
+      "amount": 1000,
+      "aspect": "arcane_terminus:infinitas"
+    },
+    {
+      "amount": 1000,
+      "aspect": "arcane_terminus:spatiotempus"
+    },
+    {
+      "amount": 500,
+      "aspect": "arcane_terminus:terminus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:girdle_fancy"
+  },
+  "components": [
+    {
+      "item": "avaritia:infinity_shield"
+    },
+    {
+      "item": "avaritia:neutron"
+    },
+    {
+      "item": "arcane_terminus:pulvis_philosophorum"
+    },
+    {
+      "item": "avaritia:neutron"
+    },
+    {
+      "item": "arcane_terminus:extremely_primordial_pearl"
+    },
+    {
+      "item": "avaritia:neutron"
+    },
+    {
+      "item": "avaritia:infinity_totem"
+    },
+    {
+      "item": "avaritia:neutron"
+    }
+  ],
+  "instability": 10,
+  "research": {
+    "entry": "arcane_terminus:aegis_girdle",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:aegis_girdle"
+  }
+}

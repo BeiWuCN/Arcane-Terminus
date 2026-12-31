@@ -1,0 +1,10 @@
+{
+  "blend": 771,
+  "color": 12124160,
+  "components": [
+    "thaumaturge:vacuos",
+    "arcane_terminus:infinitas"
+  ],
+  "tag": "terminus",
+  "texture": "arcane_terminus:textures/aspects/terminus.png"
+}

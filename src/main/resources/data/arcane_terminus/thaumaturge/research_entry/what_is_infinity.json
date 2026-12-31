@@ -1,0 +1,56 @@
+{
+  "category": "arcane_terminus:arcane_terminus",
+  "name": "research.arcane_terminus.what_is_infinity.title",
+  "parents": [
+    "arcane_terminus:akashic_record"
+  ],
+  "column": -10,
+  "row": 0,
+  "meta": [
+    "spiky",
+    "hidden"
+  ],
+  "icons": [
+    "arcane_terminus:infinitus_crystal"
+  ],
+  "stages": [
+    {
+      "text": "research.arcane_terminus.what_is_infinity.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "arcane_terminus:arcane_terminus",
+          "amount": 1
+        }
+      ],
+      "required_research": [
+        "thaumaturge:scanned/aspect/arcane_terminus/spatiotempus",
+        "thaumaturge:scanned/aspect/arcane_terminus/cosmos",
+        "thaumaturge:scanned/aspect/arcane_terminus/infinitas",
+        "thaumaturge:scanned/aspect/arcane_terminus/terminus"
+      ]
+    },
+    {
+      "text": "research.arcane_terminus.what_is_infinity.stage_1"
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "arcane_terminus:spatiotempus",
+      "amount": 1
+    },
+    {
+      "aspect": "arcane_terminus:cosmos",
+      "amount": 1
+    },
+    {
+      "aspect": "arcane_terminus:infinitas",
+      "amount": 1
+    },
+    {
+      "aspect": "arcane_terminus:terminus",
+      "amount": 1
+    }
+  ],
+  "complexity": 2
+}

@@ -1,0 +1,51 @@
+{
+  "type": "avaritia:shaped_table",
+  "key": {
+    "B": {
+      "item": "avaritia:blaze_cube_block"
+    },
+    "C": {
+      "item": "thaumaturge:crucible"
+    },
+    "D": {
+      "item": "arcane_terminus:pulvis_philosophorum"
+    },
+    "F": {
+      "item": "avaritia:star_fuel"
+    },
+    "I": {
+      "item": "avaritia:neutron_ingot"
+    },
+    "N": {
+      "item": "avaritia:neutron"
+    },
+    "P": {
+      "item": "arcane_terminus:neutron_plate"
+    },
+    "T": {
+      "item": "thaumaturge:tube_valve"
+    },
+    "U": {
+      "item": "thaumaturge:everfull_urn"
+    },
+    "W": {
+      "item": "thaumaturge:crystal_aqua"
+    }
+  },
+  "pattern": [
+    "NPPPPPPPN",
+    "IU     UI",
+    " T W W T ",
+    "IP BBB PI",
+    "N DBCBD N",
+    "IP F F PI",
+    "NIIIBIIIN",
+    "IP     PI",
+    "NN     NN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:neutronium_crucible"
+  },
+  "tier": 4
+}

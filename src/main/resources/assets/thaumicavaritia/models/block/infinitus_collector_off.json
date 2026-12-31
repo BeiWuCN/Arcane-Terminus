@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/orientable",
-  "textures": {
-    "side": "thaumicavaritia:block/limit_frame",
-    "front": "thaumicavaritia:block/infinitus_collector_front_off",
-    "top": "thaumicavaritia:block/limit_frame"
-  }
-}

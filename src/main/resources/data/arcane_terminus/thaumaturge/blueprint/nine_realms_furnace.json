@@ -1,0 +1,83 @@
+{
+  "x_size": 3,
+  "y_size": 3,
+  "z_size": 3,
+  "keys": {
+    "B": {
+      "source": {
+        "type": "block",
+        "block": "avaritia:blaze_cube_block"
+      },
+      "target": {
+        "type": "block",
+        "block": "arcane_terminus:ember_masonry"
+      }
+    },
+    "F": {
+      "source": {
+        "type": "block",
+        "block": "arcane_terminus:limit_frame"
+      },
+      "target": {
+        "type": "block",
+        "block": "arcane_terminus:frame_masonry"
+      }
+    },
+    "T": {
+      "source": {
+        "type": "block",
+        "block": "arcane_terminus:limit_alchemical_construct"
+      },
+      "target": {
+        "type": "air"
+      }
+    },
+    "N": {
+      "source": {
+        "type": "block",
+        "block": "arcane_terminus:limit_alchemical_construct"
+      },
+      "target": {
+        "type": "air"
+      }
+    },
+    "S": {
+      "source": {
+        "type": "block",
+        "block": "avaritia:star_fuel_block"
+      },
+      "target": {
+        "type": "block",
+        "block": "arcane_terminus:nine_realms_furnace",
+        "opposite": true
+      }
+    },
+    "A": {
+      "source": {
+        "type": "block",
+        "block": "arcane_terminus:limit_alchemical_construct"
+      },
+      "target": {
+        "type": "block",
+        "block": "arcane_terminus:limit_construct_masonry"
+      }
+    }
+  },
+  "pattern": [
+    [
+      "BFB",
+      "FTF",
+      "BFB"
+    ],
+    [
+      "BAB",
+      "ASA",
+      "BNB"
+    ],
+    [
+      "BFB",
+      "FAF",
+      "BFB"
+    ]
+  ]
+}

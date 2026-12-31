@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "halo": {
+    "color": -16777216,
+    "pulse": true,
+    "size": 8,
+    "texture": "#halo"
+  },
+  "loader": "avaritia:halo",
+  "textures": {
+    "halo": "avaritia:misc/halo",
+    "layer0": "arcane_terminus:item/infinity_wand_cap"
+  }
+}

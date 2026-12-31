@@ -1,0 +1,7 @@
+{
+  "parent": "casters_gauntlet:custom/casters_gauntlet",
+  "textures": {
+    "1": "arcane_terminus:item/neutronium_gauntlet",
+    "particle": "#1"
+  }
+}

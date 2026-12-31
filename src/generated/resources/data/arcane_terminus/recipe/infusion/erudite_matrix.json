@@ -1,0 +1,73 @@
+{
+  "type": "arcane_terminus:limit_matrix_infusion",
+  "aspects": [
+    {
+      "amount": 4096,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 2048,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 1024,
+      "aspect": "thaumaturge:machina"
+    },
+    {
+      "amount": 2048,
+      "aspect": "thaumaturge:alkimia"
+    },
+    {
+      "amount": 1500,
+      "aspect": "arcane_terminus:cosmos"
+    },
+    {
+      "amount": 1000,
+      "aspect": "arcane_terminus:infinitas"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:brain_box"
+  },
+  "components": [
+    {
+      "item": "arcane_terminus:akashic_record"
+    },
+    {
+      "item": "arcane_terminus:crystal_matrix_plate"
+    },
+    {
+      "item": "thaumaturge:jar_brain"
+    },
+    {
+      "item": "arcane_terminus:infinity_plate"
+    },
+    {
+      "item": "arcane_terminus:crystal_matrix_plate"
+    },
+    {
+      "item": "thaumaturge:morphic_resonator"
+    },
+    {
+      "item": "arcane_terminus:crystal_matrix_plate"
+    },
+    {
+      "item": "thaumaturge:jar_brain"
+    },
+    {
+      "item": "arcane_terminus:infinity_plate"
+    },
+    {
+      "item": "arcane_terminus:crystal_matrix_plate"
+    }
+  ],
+  "instability": 12,
+  "research": {
+    "entry": "arcane_terminus:erudite_matrix",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:erudite_matrix"
+  }
+}

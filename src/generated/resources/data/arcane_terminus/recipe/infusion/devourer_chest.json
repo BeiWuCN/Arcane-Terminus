@@ -1,0 +1,77 @@
+{
+  "type": "arcane_terminus:limit_matrix_infusion",
+  "aspects": [
+    {
+      "amount": 1500,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 1500,
+      "aspect": "thaumaturge:desiderium"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 1500,
+      "aspect": "thaumaturge:motus"
+    },
+    {
+      "amount": 1500,
+      "aspect": "arcane_terminus:spatiotempus"
+    },
+    {
+      "amount": 500,
+      "aspect": "arcane_terminus:infinitas"
+    },
+    {
+      "amount": 500,
+      "aspect": "arcane_terminus:terminus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:hungry_chest"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:seal_pickup_advanced"
+    },
+    {
+      "item": "arcane_terminus:infinity_plate"
+    },
+    {
+      "item": "minecraft:ender_chest"
+    },
+    {
+      "item": "avaritia:neutron_gear"
+    },
+    {
+      "item": "avaritia:infinity_catalyst"
+    },
+    {
+      "item": "thaumaturge:seal_fill_advanced"
+    },
+    {
+      "item": "arcane_terminus:infinity_plate"
+    },
+    {
+      "item": "minecraft:ender_chest"
+    },
+    {
+      "item": "avaritia:neutron_gear"
+    },
+    {
+      "item": "avaritia:endest_pearl"
+    }
+  ],
+  "instability": 10,
+  "research": {
+    "entry": "arcane_terminus:devourer_chest",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:devourer_chest"
+  }
+}

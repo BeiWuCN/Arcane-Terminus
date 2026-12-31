@@ -1,0 +1,65 @@
+package com.beiwu.arcaneterminus.block;
+
+import com.beiwu.arcaneterminus.registry.ATBlockEntities;
+import com.leclowndu93150.thaumaturge.content.essentia.smeltery.BlockSmelter;
+import com.mojang.serialization.MapCodec;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.BaseEntityBlock;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityTicker;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.BlockHitResult;
+import org.jspecify.annotations.NonNull;
+import org.jspecify.annotations.Nullable;
+
+public class CosmicNeutroniumEssentiaSmelteryBlock extends BlockSmelter {
+    private static final MapCodec<CosmicNeutroniumEssentiaSmelteryBlock> CODEC =
+            simpleCodec(CosmicNeutroniumEssentiaSmelteryBlock::new);
+
+    public CosmicNeutroniumEssentiaSmelteryBlock(Properties properties) {
+        super(properties);
+    }
+
+    @Override
+    protected @NonNull MapCodec<? extends BaseEntityBlock> codec() {
+        return CODEC;
+    }
+
+    @Override
+    public @Nullable BlockEntity newBlockEntity(BlockPos blockPos, BlockState blockState) {
+        return new CosmicNeutroniumEssentiaSmelteryBlockEntity(blockPos, blockState);
+    }
+
+    @Override
+    public @Nullable <T extends BlockEntity> BlockEntityTicker<T> getTicker(
+            Level level, BlockState blockState, BlockEntityType<T> type) {
+        if (level.isClientSide || type != ATBlockEntities.COSMIC_NEUTRONIUM_ESSENTIA_SMELTERY.get()) {
+            return null;
+        }
+        return (tickLevel, pos, tickState, be) -> {
+            if (be instanceof CosmicNeutroniumEssentiaSmelteryBlockEntity smeltery) {
+                smeltery.cosmicTick();
+            }
+        };
+    }
+
+    @Override
+    protected @NonNull InteractionResult useWithoutItem(
+            BlockState state,
+            Level level,
+            BlockPos pos,
+            Player player,
+            BlockHitResult hit) {
+        if (level.isClientSide) {
+            return InteractionResult.SUCCESS;
+        }
+        if (level.getBlockEntity(pos) instanceof CosmicNeutroniumEssentiaSmelteryBlockEntity be) {
+            player.openMenu(be, buf -> buf.writeBlockPos(pos));
+        }
+        return InteractionResult.CONSUME;
+    }
+}

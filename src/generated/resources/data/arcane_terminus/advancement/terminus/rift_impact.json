@@ -1,0 +1,28 @@
+{
+  "parent": "arcane_terminus:terminus/causality_collapser_pearl",
+  "criteria": {
+    "rift_impact": {
+      "trigger": "arcane_terminus:rift_impact"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.rift_impact.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:causality_collapser_pearl"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.rift_impact"
+    }
+  },
+  "requirements": [
+    [
+      "rift_impact"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

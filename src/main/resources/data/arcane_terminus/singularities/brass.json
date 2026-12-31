@@ -1,0 +1,9 @@
+{
+  "displayName": "singularity.arcane_terminus.brass",
+  "ingredient": {
+    "item": "thaumaturge:ingot_brass"
+  },
+  "name": "arcane_terminus:brass",
+  "overlayColor": 13216846,
+  "underlayColor": 7034655
+}

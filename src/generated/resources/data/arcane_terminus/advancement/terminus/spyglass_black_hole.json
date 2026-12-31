@@ -1,0 +1,47 @@
+{
+  "parent": "arcane_terminus:terminus/causality_collapser_pearl",
+  "criteria": {
+    "observe": {
+      "conditions": {
+        "item": {
+          "items": "minecraft:spyglass"
+        },
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "looking_at": {
+                  "type": "arcane_terminus:paradox_black_hole"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:using_item"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.spyglass_black_hole.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "minecraft:spyglass"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.spyglass_black_hole"
+    }
+  },
+  "requirements": [
+    [
+      "observe"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

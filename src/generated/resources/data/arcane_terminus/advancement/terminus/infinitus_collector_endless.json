@@ -1,0 +1,35 @@
+{
+  "parent": "arcane_terminus:terminus/infinitus_collector_dense",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "location": [
+          {
+            "block": "arcane_terminus:infinitus_collector_endless",
+            "condition": "minecraft:block_state_property"
+          }
+        ]
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.arcane_terminus.infinitus_collector_endless.desc"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:infinitus_collector_endless"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.infinitus_collector_endless"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

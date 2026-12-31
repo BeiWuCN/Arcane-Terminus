@@ -1,0 +1,34 @@
+{
+  "parent": "arcane_terminus:terminus/akashic_record",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane_terminus:crystal_matrix_plate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.crystal_matrix_plate.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:crystal_matrix_plate"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.crystal_matrix_plate"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

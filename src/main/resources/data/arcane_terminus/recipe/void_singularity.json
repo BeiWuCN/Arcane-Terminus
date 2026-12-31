@@ -1,0 +1,13 @@
+{
+  "type": "avaritia:compressor",
+  "ingredient": {
+    "item": "thaumaturge:ingot_void"
+  },
+  "result": {
+    "components": {
+      "avaritia:singularity_id": "arcane_terminus:void"
+    },
+    "id": "avaritia:singularity"
+  },
+  "timeCost": 240
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "arcane_terminus:terminus/neutronium_wand_rod",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane_terminus:infinity_wand_cap"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.infinity_wand_cap.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:infinity_wand_cap"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.infinity_wand_cap"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

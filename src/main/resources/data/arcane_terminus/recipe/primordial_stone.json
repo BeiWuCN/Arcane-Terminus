@@ -1,0 +1,27 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "group": "arcane_terminus:primordial_stone",
+  "research": { "entry": "arcane_terminus:primordial_stone", "stage": 1 },
+  "crystals": [
+    { "aspect": "thaumaturge:aer", "amount": 64 },
+    { "aspect": "thaumaturge:ignis", "amount": 64 },
+    { "aspect": "thaumaturge:aqua", "amount": 64 },
+    { "aspect": "thaumaturge:terra", "amount": 64 },
+    { "aspect": "thaumaturge:ordo", "amount": 64 },
+    { "aspect": "thaumaturge:perditio", "amount": 64 }
+  ],
+  "key": {
+    "S": { "item": "thaumaturge:stone_arcane" },
+    "P": { "item": "arcane_terminus:extremely_primordial_pearl" }
+  },
+  "pattern": [
+    "SSS",
+    "SPS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcane_terminus:primordial_stone",
+    "count": 4
+  },
+  "vis": 500
+}

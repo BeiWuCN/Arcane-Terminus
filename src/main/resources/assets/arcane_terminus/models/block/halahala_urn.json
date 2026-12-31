@@ -1,0 +1,7 @@
+{
+  "parent": "thaumaturge:block/everfull_urn",
+  "textures": {
+    "0": "arcane_terminus:block/halahala_urn",
+    "particle": "arcane_terminus:block/halahala_urn"
+  }
+}

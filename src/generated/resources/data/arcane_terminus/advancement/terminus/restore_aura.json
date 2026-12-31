@@ -1,0 +1,28 @@
+{
+  "parent": "arcane_terminus:terminus/halahala_urn",
+  "criteria": {
+    "restore_aura": {
+      "trigger": "arcane_terminus:restore_aura"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.restore_aura.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:pulvis_philosophorum"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.restore_aura"
+    }
+  },
+  "requirements": [
+    [
+      "restore_aura"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

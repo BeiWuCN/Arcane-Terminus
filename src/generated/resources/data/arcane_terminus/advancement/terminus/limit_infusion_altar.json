@@ -1,0 +1,31 @@
+{
+  "parent": "arcane_terminus:terminus/limit_matrix",
+  "criteria": {
+    "form": {
+      "conditions": {
+        "recipe_id": "arcane_terminus:dust_trigger/limit_infusion_altar"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.limit_infusion_altar.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:limit_matrix"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.limit_infusion_altar"
+    }
+  },
+  "requirements": [
+    [
+      "form"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

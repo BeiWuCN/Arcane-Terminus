@@ -1,0 +1,6 @@
+{
+  "parent": "arcane_terminus:block/essentia_jar",
+  "textures": {
+    "lid": "arcane_terminus:block/neutronium_jar"
+  }
+}

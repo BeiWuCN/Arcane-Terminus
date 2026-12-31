@@ -1,0 +1,91 @@
+{
+  "type": "arcane_terminus:limit_matrix_infusion",
+  "aspects": [
+    {
+      "amount": 8000,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 6000,
+      "aspect": "thaumaturge:vitium"
+    },
+    {
+      "amount": 4000,
+      "aspect": "thaumaturge:auram"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 2000,
+      "aspect": "arcane_terminus:spatiotempus"
+    },
+    {
+      "amount": 1000,
+      "aspect": "arcane_terminus:infinitas"
+    },
+    {
+      "amount": 1000,
+      "aspect": "arcane_terminus:terminus"
+    }
+  ],
+  "catalyst": {
+    "item": "minecraft:sponge"
+  },
+  "components": [
+    {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:void"
+      },
+      "items": "avaritia:singularity"
+    },
+    {
+      "item": "thaumaturge:flux_scrubber"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "avaritia:infinity_catalyst"
+    },
+    {
+      "item": "thaumaturge:flux_scrubber"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:void"
+      },
+      "items": "avaritia:singularity"
+    },
+    {
+      "item": "thaumaturge:flux_scrubber"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "avaritia:infinity_catalyst"
+    },
+    {
+      "item": "thaumaturge:flux_scrubber"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    }
+  ],
+  "instability": 10,
+  "research": {
+    "entry": "arcane_terminus:halahala_urn",
+    "stage": 2
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:creative_flux_sponge"
+  }
+}

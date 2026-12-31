@@ -1,0 +1,55 @@
+{
+  "parent": "arcane_terminus:terminus/neutronium_wand_rod",
+  "criteria": {
+    "assemble": {
+      "conditions": {
+        "items": [
+          {
+            "components": {
+              "thaumaturge:wand_parts": {
+                "cap": "arcane_terminus:crystal_matrix",
+                "rod": "arcane_terminus:neutronium"
+              }
+            },
+            "items": "thaumaturge:wand"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.crystal_matrix_neutronium_wand.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "components": {
+        "thaumaturge:wand_parts": {
+          "cap": "arcane_terminus:crystal_matrix",
+          "rod": "arcane_terminus:neutronium"
+        },
+        "thaumaturge:wand_vis": {
+          "thaumaturge:aer": 999999900,
+          "thaumaturge:aqua": 999999900,
+          "thaumaturge:ignis": 999999900,
+          "thaumaturge:ordo": 999999900,
+          "thaumaturge:perditio": 999999900,
+          "thaumaturge:terra": 999999900
+        }
+      },
+      "count": 1,
+      "id": "thaumaturge:wand"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.crystal_matrix_neutronium_wand"
+    }
+  },
+  "requirements": [
+    [
+      "assemble"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

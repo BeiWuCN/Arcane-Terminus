@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "halo": {
+    "color": 1795162112,
+    "pulse": false,
+    "size": 4,
+    "texture": "#halo"
+  },
+  "loader": "avaritia:halo",
+  "textures": {
+    "halo": "avaritia:misc/halo",
+    "layer0": "arcane_terminus:item/focus_setting_crystal_matrix"
+  }
+}

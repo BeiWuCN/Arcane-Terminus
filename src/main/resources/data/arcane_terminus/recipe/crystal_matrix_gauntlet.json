@@ -1,0 +1,108 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "casters_gauntlet"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "catalyst": {
+    "type": "neoforge:difference",
+    "base": {
+      "type": "neoforge:components",
+      "items": "casters_gauntlet:casters_gauntlet_basic",
+      "components": {
+        "thaumaturge:wand_parts": {
+          "cap": "casters_gauntlet:void",
+          "rod": "casters_gauntlet:silverwood"
+        }
+      },
+      "strict": false
+    },
+    "subtracted": [
+      {
+        "type": "neoforge:components",
+        "items": "casters_gauntlet:casters_gauntlet_basic",
+        "components": {
+          "arcane_terminus:gauntlet_tier": "crystal_matrix"
+        },
+        "strict": false
+      },
+      {
+        "type": "neoforge:components",
+        "items": "casters_gauntlet:casters_gauntlet_basic",
+        "components": {
+          "arcane_terminus:gauntlet_tier": "neutronium"
+        },
+        "strict": false
+      },
+      {
+        "type": "neoforge:components",
+        "items": "casters_gauntlet:casters_gauntlet_basic",
+        "components": {
+          "arcane_terminus:gauntlet_tier": "infinity"
+        },
+        "strict": false
+      }
+    ]
+  },
+  "components": [
+    {
+      "item": "arcane_terminus:focus_setting_crystal_matrix"
+    },
+    {
+      "item": "arcane_terminus:crystal_matrix_plate"
+    },
+    {
+      "item": "minecraft:amethyst_cluster"
+    },
+    {
+      "item": "avaritia:crystal_matrix_ingot"
+    },
+    {
+      "item": "arcane_terminus:finger_caps_crystal_matrix"
+    },
+    {
+      "item": "arcane_terminus:crystal_matrix_wand_cap"
+    },
+    {
+      "item": "arcane_terminus:magic_circuit_inlay_crystal_matrix"
+    },
+    {
+      "item": "minecraft:amethyst_cluster"
+    },
+    {
+      "item": "avaritia:crystal_matrix_ingot"
+    },
+    {
+      "item": "arcane_terminus:crystal_matrix_plate"
+    }
+  ],
+  "aspects": [
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 2000
+    },
+    {
+      "aspect": "thaumaturge:vitreus",
+      "amount": 1500
+    },
+    {
+      "aspect": "thaumaturge:motus",
+      "amount": 1000
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 500
+    }
+  ],
+  "instability": 6,
+  "catalyst_patch": {
+    "arcane_terminus:gauntlet_tier": "crystal_matrix",
+    "minecraft:item_name": "{\"translate\":\"item.arcane_terminus.crystal_matrix_gauntlet\",\"color\":\"aqua\"}",
+    "thaumaturge:wand_parts": {
+      "cap": "arcane_terminus:crystal_matrix",
+      "rod": "casters_gauntlet:silverwood"
+    }
+  }
+}

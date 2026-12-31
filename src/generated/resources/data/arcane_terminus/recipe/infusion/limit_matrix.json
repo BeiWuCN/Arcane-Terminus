@@ -1,0 +1,99 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 5000,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 2000,
+      "aspect": "arcane_terminus:spatiotempus"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:vinculum"
+    },
+    {
+      "amount": 1500,
+      "aspect": "thaumaturge:auram"
+    },
+    {
+      "amount": 1500,
+      "aspect": "thaumaturge:motus"
+    },
+    {
+      "amount": 2000,
+      "aspect": "arcane_terminus:cosmos"
+    },
+    {
+      "amount": 500,
+      "aspect": "arcane_terminus:infinitas"
+    },
+    {
+      "amount": 500,
+      "aspect": "arcane_terminus:terminus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:infusion_matrix"
+  },
+  "components": [
+    {
+      "item": "avaritia:infinity"
+    },
+    {
+      "item": "arcane_terminus:pulvis_philosophorum"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "avaritia:full_matter_cluster"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:thaumium"
+      },
+      "items": "avaritia:singularity"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "avaritia:infinity"
+    },
+    {
+      "item": "arcane_terminus:pulvis_philosophorum"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "avaritia:full_matter_cluster"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:thaumium"
+      },
+      "items": "avaritia:singularity"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    }
+  ],
+  "instability": 10,
+  "research": {
+    "entry": "arcane_terminus:limit_matrix",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:limit_matrix"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 4500,
+      "aspect": "arcane_terminus:spatiotempus"
+    },
+    {
+      "amount": 8000,
+      "aspect": "thaumaturge:vinculum"
+    },
+    {
+      "amount": 6000,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 6000,
+      "aspect": "thaumaturge:auram"
+    },
+    {
+      "amount": 2500,
+      "aspect": "arcane_terminus:cosmos"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:machina"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:metallum"
+    },
+    {
+      "amount": 500,
+      "aspect": "arcane_terminus:terminus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:node_stabilizer_advanced"
+  },
+  "components": [
+    {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:brass"
+      },
+      "items": "avaritia:singularity"
+    },
+    {
+      "item": "avaritia:neutron"
+    },
+    {
+      "item": "minecraft:lodestone"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:brass"
+      },
+      "items": "avaritia:singularity"
+    },
+    {
+      "item": "avaritia:neutron"
+    },
+    {
+      "item": "minecraft:lodestone"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:brass"
+      },
+      "items": "avaritia:singularity"
+    },
+    {
+      "item": "avaritia:neutron"
+    },
+    {
+      "item": "minecraft:lodestone"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:brass"
+      },
+      "items": "avaritia:singularity"
+    },
+    {
+      "item": "avaritia:neutron"
+    },
+    {
+      "item": "minecraft:lodestone"
+    }
+  ],
+  "instability": 8,
+  "research": {
+    "entry": "arcane_terminus:node_anchor",
+    "stage": 2
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:node_anchor"
+  }
+}

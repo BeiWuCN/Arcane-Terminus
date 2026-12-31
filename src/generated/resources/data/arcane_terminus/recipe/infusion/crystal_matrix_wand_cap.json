@@ -1,0 +1,103 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 6000,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 6000,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:auram"
+    },
+    {
+      "amount": 1500,
+      "aspect": "thaumaturge:vitreus"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 2000,
+      "aspect": "arcane_terminus:cosmos"
+    },
+    {
+      "amount": 500,
+      "aspect": "arcane_terminus:infinitas"
+    }
+  ],
+  "catalyst": {
+    "item": "arcane_terminus:inter_crystal_matrix_wand_cap"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:crystal_ignis"
+    },
+    {
+      "item": "arcane_terminus:pulvis_philosophorum"
+    },
+    {
+      "item": "thaumaturge:crystal_aer"
+    },
+    {
+      "item": "thaumaturge:primal_charm"
+    },
+    {
+      "item": "thaumaturge:crystal_terra"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "thaumaturge:crystal_aqua"
+    },
+    {
+      "item": "arcane_terminus:pulvis_philosophorum"
+    },
+    {
+      "item": "thaumaturge:crystal_ordo"
+    },
+    {
+      "item": "thaumaturge:primal_charm"
+    },
+    {
+      "item": "thaumaturge:crystal_perditio"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    }
+  ],
+  "instability": 7,
+  "research": {
+    "entry": "arcane_terminus:crystal_matrix_wand_cap",
+    "stage": 2
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:crystal_matrix_wand_cap"
+  }
+}

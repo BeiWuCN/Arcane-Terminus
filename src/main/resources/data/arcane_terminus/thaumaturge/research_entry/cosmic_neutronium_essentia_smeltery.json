@@ -1,0 +1,100 @@
+{
+  "category": "arcane_terminus:arcane_terminus",
+  "name": "block.arcane_terminus.cosmic_neutronium_essentia_smeltery",
+  "parents": [
+    "~arcane_terminus:infinitus_collector",
+    "thaumaturge:essentia_smelter_void",
+    "arcane_terminus:infinitus_collector_compact",
+    "~arcane_terminus:infinity_plate"
+  ],
+  "column": 5,
+  "row": -2,
+  "meta": [
+    "reverse"
+  ],
+  "icons": [
+    "arcane_terminus:cosmic_neutronium_essentia_smeltery"
+  ],
+  "stages": [
+    {
+      "text": "research.arcane_terminus.cosmic_neutronium_essentia_smeltery.notes",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "arcane_terminus:arcane_terminus",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "avaritia:dense_neutron_collector"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "avaritia:dense_neutron_compressor"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.arcane_terminus.cosmic_neutronium_essentia_smeltery.stage_0",
+      "craft": [
+        {
+          "items": [
+            "thaumaturge:smelter_void"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.arcane_terminus.cosmic_neutronium_essentia_smeltery.stage_1",
+      "recipes": [
+        "arcane_terminus:infusion/cosmic_neutronium_essentia_smeltery"
+      ]
+    }
+  ],
+  "complexity": 3,
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:motus",
+      "amount": 1
+    },
+    {
+      "aspect": "arcane_terminus:cosmos",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:alkimia",
+      "amount": 1
+    }
+  ]
+}

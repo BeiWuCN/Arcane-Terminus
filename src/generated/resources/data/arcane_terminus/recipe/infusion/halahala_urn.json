@@ -1,0 +1,108 @@
+{
+  "type": "arcane_terminus:limit_matrix_infusion",
+  "aspects": [
+    {
+      "amount": 8000,
+      "aspect": "thaumaturge:alkimia"
+    },
+    {
+      "amount": 6000,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 6000,
+      "aspect": "thaumaturge:vitium"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:permutatio"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:herba"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 1500,
+      "aspect": "arcane_terminus:spatiotempus"
+    },
+    {
+      "amount": 1000,
+      "aspect": "arcane_terminus:infinitas"
+    },
+    {
+      "amount": 1000,
+      "aspect": "arcane_terminus:terminus"
+    }
+  ],
+  "catalyst": {
+    "type": "neoforge:components",
+    "components": {
+      "minecraft:attribute_modifiers": {
+        "modifiers": []
+      },
+      "minecraft:enchantments": {
+        "levels": {}
+      },
+      "minecraft:lore": [],
+      "minecraft:max_stack_size": 1,
+      "minecraft:rarity": "avaritia:legend",
+      "minecraft:repair_cost": 0
+    },
+    "items": "avaritia:infinity_bucket",
+    "strict": true
+  },
+  "components": [
+    {
+      "item": "thaumaturge:creative_flux_sponge"
+    },
+    {
+      "item": "arcane_terminus:pulvis_philosophorum"
+    },
+    {
+      "item": "thaumaturge:ethereal_bloom"
+    },
+    {
+      "item": "avaritia:crystal_matrix"
+    },
+    {
+      "item": "thaumaturge:void_siphon"
+    },
+    {
+      "item": "thaumaturge:ethereal_bloom"
+    },
+    {
+      "item": "avaritia:crystal_matrix"
+    },
+    {
+      "item": "arcane_terminus:pulvis_philosophorum"
+    },
+    {
+      "item": "thaumaturge:ethereal_bloom"
+    },
+    {
+      "item": "avaritia:crystal_matrix"
+    },
+    {
+      "item": "thaumaturge:void_siphon"
+    },
+    {
+      "item": "thaumaturge:ethereal_bloom"
+    },
+    {
+      "item": "avaritia:crystal_matrix"
+    }
+  ],
+  "instability": 10,
+  "research": {
+    "entry": "arcane_terminus:halahala_urn",
+    "stage": 2
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:halahala_urn"
+  }
+}

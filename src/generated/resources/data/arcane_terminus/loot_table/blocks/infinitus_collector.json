@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "functions": [
+    {
+      "block": "arcane_terminus:infinitus_collector",
+      "function": "minecraft:copy_state",
+      "properties": [
+        "lit"
+      ]
+    }
+  ],
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "arcane_terminus:infinitus_collector"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "arcane_terminus:blocks/infinitus_collector"
+}

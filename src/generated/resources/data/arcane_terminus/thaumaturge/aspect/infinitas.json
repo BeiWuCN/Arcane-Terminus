@@ -1,0 +1,9 @@
+{
+  "color": 1973790,
+  "components": [
+    "arcane_terminus:cosmos",
+    "thaumaturge:ordo"
+  ],
+  "tag": "infinitas",
+  "texture": "arcane_terminus:textures/aspects/infinitas.png"
+}

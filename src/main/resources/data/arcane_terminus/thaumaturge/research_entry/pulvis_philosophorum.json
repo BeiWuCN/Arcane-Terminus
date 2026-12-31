@@ -1,0 +1,82 @@
+{
+  "category": "arcane_terminus:arcane_terminus",
+  "name": "research.arcane_terminus.pulvis_philosophorum.title",
+  "parents": [
+    "arcane_terminus:what_is_infinity"
+  ],
+  "column": -10,
+  "row": 3,
+  "meta": [
+    "spiky",
+    "reverse",
+    "hidden"
+  ],
+  "icons": [
+    "arcane_terminus:pulvis_philosophorum"
+  ],
+  "stages": [
+    {
+      "text": "research.arcane_terminus.pulvis_philosophorum.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "arcane_terminus:arcane_terminus",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "thaumaturge:salis_mundus"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "avaritia:infinity_catalyst"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "thaumaturge:amber"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.arcane_terminus.pulvis_philosophorum.stage_1",
+      "recipes": [
+        "arcane_terminus:infusion/pulvis_philosophorum"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "arcane_terminus:infinitas",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:alkimia",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 1
+    }
+  ],
+  "complexity": 2
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "arcane_terminus:terminus/causality_collapser_pearl",
+  "criteria": {
+    "rebound": {
+      "trigger": "arcane_terminus:rebound"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.rebound.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:iridescent_white_hole"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.rebound"
+    }
+  },
+  "requirements": [
+    [
+      "rebound"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

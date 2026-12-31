@@ -1,0 +1,32 @@
+{
+  "parent": "arcane_terminus:terminus/writing",
+  "criteria": {
+    "drink": {
+      "conditions": {
+        "item": {
+          "items": "arcane_terminus:lethe_water"
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.lethe_water.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:lethe_water"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.lethe_water"
+    }
+  },
+  "requirements": [
+    [
+      "drink"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

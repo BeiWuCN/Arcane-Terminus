@@ -1,0 +1,10 @@
+{
+  "values": {
+    "arcane_terminus:arcane_singularity_focus": {
+      "branches": 1024,
+      "complexity": 19200,
+      "depth": 3584,
+      "repeats": 1024
+    }
+  }
+}

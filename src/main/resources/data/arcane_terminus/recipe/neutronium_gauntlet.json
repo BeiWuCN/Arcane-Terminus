@@ -1,0 +1,80 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "casters_gauntlet"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "catalyst": {
+    "type": "neoforge:components",
+    "items": "casters_gauntlet:casters_gauntlet_basic",
+    "components": {
+      "arcane_terminus:gauntlet_tier": "crystal_matrix",
+      "thaumaturge:wand_parts": {
+        "cap": "arcane_terminus:crystal_matrix",
+        "rod": "casters_gauntlet:silverwood"
+      }
+    },
+    "strict": false
+  },
+  "components": [
+    {
+      "item": "arcane_terminus:focus_setting_neutronium"
+    },
+    {
+      "item": "arcane_terminus:neutron_plate"
+    },
+    {
+      "item": "avaritia:neutron_gear"
+    },
+    {
+      "item": "avaritia:neutron_ingot"
+    },
+    {
+      "item": "arcane_terminus:finger_caps_neutronium"
+    },
+    {
+      "item": "arcane_terminus:neutronium_wand_rod"
+    },
+    {
+      "item": "arcane_terminus:magic_circuit_inlay_neutronium"
+    },
+    {
+      "item": "avaritia:neutron_gear"
+    },
+    {
+      "item": "avaritia:neutron_ingot"
+    },
+    {
+      "item": "arcane_terminus:neutron_plate"
+    }
+  ],
+  "aspects": [
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 4000
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3000
+    },
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 2000
+    },
+    {
+      "aspect": "arcane_terminus:cosmos",
+      "amount": 1500
+    }
+  ],
+  "instability": 9,
+  "catalyst_patch": {
+    "arcane_terminus:gauntlet_tier": "neutronium",
+    "minecraft:item_name": "{\"translate\":\"item.arcane_terminus.neutronium_gauntlet\",\"color\":\"light_purple\"}",
+    "thaumaturge:wand_parts": {
+      "cap": "arcane_terminus:crystal_matrix",
+      "rod": "arcane_terminus:neutronium"
+    }
+  }
+}

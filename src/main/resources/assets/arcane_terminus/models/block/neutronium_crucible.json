@@ -1,0 +1,10 @@
+{
+  "parent": "thaumaturge:block/crucible",
+  "textures": {
+    "side": "arcane_terminus:block/neutronium_crucible_side",
+    "particle": "arcane_terminus:block/neutronium_crucible_bottom",
+    "top": "arcane_terminus:block/neutronium_crucible_top",
+    "bottom": "arcane_terminus:block/neutronium_crucible_bottom",
+    "inner": "arcane_terminus:block/neutronium_crucible_inner"
+  }
+}

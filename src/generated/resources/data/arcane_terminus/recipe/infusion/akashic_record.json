@@ -1,0 +1,80 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:cognitio"
+    }
+  ],
+  "catalyst": {
+    "item": "minecraft:paper"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:curio_rites"
+    },
+    {
+      "item": "thaumaturge:curio_preserved"
+    },
+    [
+      {
+        "type": "neoforge:components",
+        "components": {
+          "minecraft:damage": 0
+        },
+        "items": "thaumaturge:primordial_pearl"
+      },
+      {
+        "item": "arcane_terminus:extremely_primordial_pearl"
+      }
+    ],
+    {
+      "item": "thaumaturge:curio_arcane"
+    },
+    {
+      "item": "thaumaturge:pech_wand"
+    },
+    {
+      "item": "thaumaturge:curio_ancient"
+    },
+    {
+      "item": "avaritia:infinity_catalyst"
+    },
+    {
+      "item": "thaumaturge:curio_knowledge"
+    }
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "arcane_terminus:akashic_record",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:akashic_record"
+  }
+}

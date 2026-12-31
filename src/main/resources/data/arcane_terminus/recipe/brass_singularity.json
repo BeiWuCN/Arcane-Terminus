@@ -1,0 +1,13 @@
+{
+  "type": "avaritia:compressor",
+  "ingredient": {
+    "item": "thaumaturge:ingot_brass"
+  },
+  "result": {
+    "components": {
+      "avaritia:singularity_id": "arcane_terminus:brass"
+    },
+    "id": "avaritia:singularity"
+  },
+  "timeCost": 240
+}

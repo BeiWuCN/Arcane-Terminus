@@ -1,0 +1,71 @@
+{
+  "category": "arcane_terminus:arcane_terminus",
+  "name": "research.arcane_terminus.infinitus_collector.title",
+  "parents": [
+    "arcane_terminus:primordial_stone"
+  ],
+  "column": 4,
+  "row": 0,
+  "meta": [
+    "spiky",
+    "hidden"
+  ],
+  "icons": [
+    "arcane_terminus:infinitus_collector"
+  ],
+  "stages": [
+    {
+      "text": "research.arcane_terminus.infinitus_collector.notes",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "arcane_terminus:arcane_terminus",
+          "amount": 1
+        }
+      ],
+      "required_research": [
+        "thaumaturge:scanned/item/avaritia/neutron_collector"
+      ]
+    },
+    {
+      "text": "research.arcane_terminus.infinitus_collector.stage_0",
+      "recipes": [
+        "arcane_terminus:neutron_plate",
+        "arcane_terminus:limit_frame",
+        "arcane_terminus:infinitus_collector",
+        "arcane_terminus:collection/infinitus_collector"
+      ],
+      "craft": [
+        {
+          "items": [
+            "arcane_terminus:infinitus_collector"
+          ],
+          "amount": 1
+        }
+      ]
+    }
+  ],
+  "complexity": 1,
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:vinculum",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:auram",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 1
+    }
+  ]
+}

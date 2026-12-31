@@ -1,0 +1,36 @@
+{
+  "type": "avaritia:shaped_table",
+  "key": {
+    "B": {
+      "item": "avaritia:neutron"
+    },
+    "E": {
+      "item": "arcane_terminus:extremely_primordial_pearl"
+    },
+    "I": {
+      "item": "avaritia:neutron_ingot"
+    },
+    "P": {
+      "item": "arcane_terminus:neutron_plate"
+    },
+    "R": {
+      "item": "thaumaturge:staff_rod_primal"
+    }
+  },
+  "pattern": [
+    "      II ",
+    "     IPBI",
+    "    IPEPI",
+    "   IPBPI ",
+    "  IPRPI  ",
+    " IPBPI   ",
+    "IPEPI    ",
+    "IBPI     ",
+    " II      "
+  ],
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:neutronium_wand_rod"
+  },
+  "tier": 4
+}

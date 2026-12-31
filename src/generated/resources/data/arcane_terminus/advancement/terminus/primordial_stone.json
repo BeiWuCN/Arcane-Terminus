@@ -1,0 +1,34 @@
+{
+  "parent": "arcane_terminus:terminus/extremely_primordial_pearl",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane_terminus:primordial_stone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.primordial_stone.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:primordial_stone"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.primordial_stone"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

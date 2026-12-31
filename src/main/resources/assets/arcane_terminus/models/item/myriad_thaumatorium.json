@@ -1,0 +1,54 @@
+{
+  "parent": "minecraft:block/block",
+  "display": {
+    "gui": {
+      "rotation": [30, 225, 0],
+      "translation": [2.65, -0.9, 0],
+      "scale": [0.625, 0.625, 0.625]
+    }
+  },
+  "loader": "neoforge:composite",
+  "textures": {
+    "particle": "arcane_terminus:block/limit_frame"
+  },
+  "children": {
+    "base": {
+      "loader": "neoforge:obj",
+      "model": "arcane_terminus:models/block/myriad_thaumatorium.obj",
+      "automatic_culling": false,
+      "emissive_ambient": false,
+      "transform": {
+        "origin": "center",
+        "translation": [
+          0,
+          -0.3125,
+          0
+        ],
+        "scale": [
+          0.625,
+          0.625,
+          0.625
+        ]
+      }
+    },
+    "crown": {
+      "loader": "neoforge:obj",
+      "model": "arcane_terminus:models/block/myriad_thaumatorium_top.obj",
+      "automatic_culling": false,
+      "emissive_ambient": false,
+      "transform": {
+        "origin": "center",
+        "translation": [
+          0,
+          0.3125,
+          0
+        ],
+        "scale": [
+          0.625,
+          0.625,
+          0.625
+        ]
+      }
+    }
+  }
+}

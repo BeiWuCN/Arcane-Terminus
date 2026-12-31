@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "collapsed=false,facing=east": {
+      "model": "arcane_terminus:block/nine_realms_furnace",
+      "y": 90
+    },
+    "collapsed=false,facing=north": {
+      "model": "arcane_terminus:block/nine_realms_furnace"
+    },
+    "collapsed=false,facing=south": {
+      "model": "arcane_terminus:block/nine_realms_furnace",
+      "y": 180
+    },
+    "collapsed=false,facing=west": {
+      "model": "arcane_terminus:block/nine_realms_furnace",
+      "y": 270
+    },
+    "collapsed=true,facing=east": {
+      "model": "arcane_terminus:block/nine_realms_furnace_collapsed",
+      "y": 90
+    },
+    "collapsed=true,facing=north": {
+      "model": "arcane_terminus:block/nine_realms_furnace_collapsed"
+    },
+    "collapsed=true,facing=south": {
+      "model": "arcane_terminus:block/nine_realms_furnace_collapsed",
+      "y": 180
+    },
+    "collapsed=true,facing=west": {
+      "model": "arcane_terminus:block/nine_realms_furnace_collapsed",
+      "y": 270
+    }
+  }
+}

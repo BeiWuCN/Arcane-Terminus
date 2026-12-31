@@ -1,0 +1,10 @@
+{
+  "blend": 771,
+  "color": 10648552,
+  "components": [
+    "arcane_terminus:spatiotempus",
+    "thaumaturge:lux"
+  ],
+  "tag": "cosmos",
+  "texture": "arcane_terminus:textures/aspects/cosmos.png"
+}

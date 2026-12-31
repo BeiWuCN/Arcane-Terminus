@@ -1,0 +1,11 @@
+{
+  "parent": "thaumaturge:block/smelter_basic_off",
+  "textures": {
+    "north": "arcane_terminus:block/cosmic_neutronium_essentia_smeltery_front_off",
+    "south": "arcane_terminus:block/cosmic_neutronium_essentia_smeltery_side",
+    "east": "arcane_terminus:block/cosmic_neutronium_essentia_smeltery_side",
+    "west": "arcane_terminus:block/cosmic_neutronium_essentia_smeltery_side",
+    "particle": "arcane_terminus:block/cosmic_neutronium_essentia_smeltery_side",
+    "up": "arcane_terminus:block/cosmic_neutronium_essentia_smeltery_top"
+  }
+}

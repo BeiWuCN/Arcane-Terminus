@@ -1,0 +1,7 @@
+{
+  "type": "arcane_terminus:pulvis_dust_trigger_multiblock",
+  "blueprint": "arcane_terminus:limit_infusion_altar",
+  "research": {"entry": "thaumaturge:infusion"},
+  "result": {"count": 1, "id": "arcane_terminus:limit_matrix"}
+}
+

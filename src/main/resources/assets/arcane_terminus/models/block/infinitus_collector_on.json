@@ -1,0 +1,18 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "side": "arcane_terminus:block/infinitus_collector_side",
+    "front": "arcane_terminus:block/infinitus_collector_front_on",
+    "top": "arcane_terminus:block/infinitus_collector_top",
+    "bottom": "arcane_terminus:block/limit_frame",
+    "south": "#bottom"
+  },
+  "elements": [
+    {"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#top","cullface":"up"},"down":{"texture":"#bottom","cullface":"down"},"east":{"texture":"#side","cullface":"east"},"west":{"texture":"#side","cullface":"west"},"south":{"texture":"#south","cullface":"south"}}},
+    {"from":[0,11,0],"to":[16,16,16],"faces":{"north":{"texture":"#front","cullface":"north","uv":[0,0,16,5]}}},
+    {"from":[14,5,0],"to":[16,11,16],"faces":{"north":{"texture":"#front","cullface":"north","uv":[0,5,2,11]}}},
+    {"from":[2,5,0],"to":[14,11,16],"shade":false,"faces":{"north":{"texture":"#front","cullface":"north","uv":[2,5,14,11],"neoforge_data":{"block_light":15,"sky_light":15,"ambient_occlusion":false}}}},
+    {"from":[0,5,0],"to":[2,11,16],"faces":{"north":{"texture":"#front","cullface":"north","uv":[14,5,16,11]}}},
+    {"from":[0,0,0],"to":[16,5,16],"faces":{"north":{"texture":"#front","cullface":"north","uv":[0,11,16,16]}}}
+  ]
+}

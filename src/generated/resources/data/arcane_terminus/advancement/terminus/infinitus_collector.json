@@ -1,0 +1,35 @@
+{
+  "parent": "arcane_terminus:terminus/primordial_stone",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "location": [
+          {
+            "block": "arcane_terminus:infinitus_collector",
+            "condition": "minecraft:block_state_property"
+          }
+        ]
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.infinitus_collector.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:infinitus_collector"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.infinitus_collector"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

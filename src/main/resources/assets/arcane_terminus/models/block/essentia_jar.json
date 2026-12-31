@@ -1,0 +1,61 @@
+{
+  "parent": "thaumaturge:block/jar_normal",
+  "ambientocclusion": false,
+  "render_type": "minecraft:translucent",
+  "elements": [
+    {
+      "from": [3, 0, 3],
+      "to": [13, 12, 13],
+      "faces": {
+        "north": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "up": {
+          "texture": "#top"
+        },
+        "down": {
+          "texture": "#bottom"
+        }
+      }
+    },
+    {
+      "from": [5, 12, 5],
+      "to": [11, 14, 11],
+      "faces": {
+        "north": {
+          "texture": "#lid",
+          "uv": [5, 0, 11, 2]
+        },
+        "south": {
+          "texture": "#lid",
+          "uv": [5, 11, 11, 13]
+        },
+        "east": {
+          "texture": "#lid",
+          "uv": [5, 3, 11, 5]
+        },
+        "west": {
+          "texture": "#lid",
+          "uv": [5, 14, 11, 16]
+        },
+        "up": {
+          "texture": "#lid",
+          "uv": [5, 5, 11, 11]
+        },
+        "down": {
+          "texture": "#lid",
+          "uv": [5, 5, 11, 11]
+        }
+      }
+    }
+  ]
+}

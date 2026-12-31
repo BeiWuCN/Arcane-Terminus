@@ -1,0 +1,35 @@
+{
+  "parent": "arcane_terminus:terminus/pulvis_philosophorum",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "location": [
+          {
+            "block": "arcane_terminus:neutronium_crucible",
+            "condition": "minecraft:block_state_property"
+          }
+        ]
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.neutronium_crucible.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:neutronium_crucible"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.neutronium_crucible"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

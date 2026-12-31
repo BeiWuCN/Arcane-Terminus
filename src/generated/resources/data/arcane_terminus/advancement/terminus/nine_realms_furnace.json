@@ -1,0 +1,31 @@
+{
+  "parent": "arcane_terminus:terminus/pulvis_philosophorum",
+  "criteria": {
+    "form": {
+      "conditions": {
+        "recipe_id": "arcane_terminus:dust_trigger/nine_realms_furnace"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.nine_realms_furnace.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:nine_realms_furnace"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.nine_realms_furnace"
+    }
+  },
+  "requirements": [
+    [
+      "form"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

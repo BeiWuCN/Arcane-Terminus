@@ -1,0 +1,6 @@
+{
+  "parent": "arcane_terminus:block/infinitus_collector_on",
+  "textures": {
+    "front": "arcane_terminus:block/infinitus_collector_dense_front_on"
+  }
+}

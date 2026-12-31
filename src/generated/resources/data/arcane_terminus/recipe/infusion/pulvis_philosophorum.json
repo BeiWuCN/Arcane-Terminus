@@ -1,0 +1,75 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 5000,
+      "aspect": "thaumaturge:auram"
+    },
+    {
+      "amount": 5000,
+      "aspect": "thaumaturge:desiderium"
+    },
+    {
+      "amount": 5000,
+      "aspect": "thaumaturge:alkimia"
+    },
+    {
+      "amount": 5000,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 5000,
+      "aspect": "thaumaturge:spiritus"
+    },
+    {
+      "amount": 5000,
+      "aspect": "thaumaturge:vitreus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:salis_mundus"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:amber"
+    },
+    {
+      "item": "thaumaturge:crystal_aer"
+    },
+    {
+      "item": "thaumaturge:crystal_ignis"
+    },
+    [
+      {
+        "item": "thaumaturge:primordial_pearl"
+      },
+      {
+        "item": "arcane_terminus:extremely_primordial_pearl"
+      }
+    ],
+    {
+      "item": "thaumaturge:crystal_aqua"
+    },
+    {
+      "item": "thaumaturge:crystal_terra"
+    },
+    {
+      "item": "avaritia:infinity_catalyst"
+    },
+    {
+      "item": "thaumaturge:crystal_ordo"
+    },
+    {
+      "item": "thaumaturge:crystal_perditio"
+    }
+  ],
+  "instability": 10,
+  "research": {
+    "entry": "arcane_terminus:pulvis_philosophorum",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:pulvis_philosophorum"
+  }
+}

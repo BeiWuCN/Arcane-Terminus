@@ -1,0 +1,50 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:permutatio"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:sensus"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:desiderium"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:vacuos"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:scribing_tools"
+  },
+  "components": [
+    {
+      "item": "minecraft:glow_ink_sac"
+    },
+    {
+      "item": "arcane_terminus:sibyl_leaf"
+    },
+    {
+      "item": "arcane_terminus:extremely_primordial_pearl"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "arcane_terminus:akashic_record"
+    }
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "arcane_terminus:qalam",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:infinity_scribing_tools"
+  }
+}

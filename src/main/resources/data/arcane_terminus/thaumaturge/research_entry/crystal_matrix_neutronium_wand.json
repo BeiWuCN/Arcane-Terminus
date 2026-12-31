@@ -1,0 +1,80 @@
+{
+  "category": "arcane_terminus:arcane_terminus",
+  "name": "research.arcane_terminus.crystal_matrix_neutronium_wand.title",
+  "parents": [
+    "arcane_terminus:crystal_matrix_wand_cap",
+    "arcane_terminus:neutronium_wand_rod"
+  ],
+  "column": -2,
+  "row": -4,
+  "meta": [
+    "hex",
+    "reverse"
+  ],
+  "icons": [
+    "thaumaturge:wand"
+  ],
+  "stages": [
+    {
+      "text": "research.arcane_terminus.crystal_matrix_neutronium_wand.notes",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "arcane_terminus:arcane_terminus",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "arcane_terminus:crystal_matrix_wand_cap"
+          ],
+          "amount": 2
+        },
+        {
+          "items": [
+            "arcane_terminus:neutronium_wand_rod"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.arcane_terminus.crystal_matrix_neutronium_wand.stage_0",
+      "recipes": [
+        "thaumaturge:wand/assembly/arcane_terminus_crystal_matrix_arcane_terminus_neutronium"
+      ]
+    }
+  ],
+  "complexity": 2,
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:auram",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:vitreus",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:vinculum",
+      "amount": 1
+    }
+  ]
+}

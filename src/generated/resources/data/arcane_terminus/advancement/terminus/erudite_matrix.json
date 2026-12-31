@@ -1,0 +1,35 @@
+{
+  "parent": "arcane_terminus:terminus/myriad_thaumatorium",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "location": [
+          {
+            "block": "arcane_terminus:erudite_matrix",
+            "condition": "minecraft:block_state_property"
+          }
+        ]
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.erudite_matrix.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:erudite_matrix"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.erudite_matrix"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

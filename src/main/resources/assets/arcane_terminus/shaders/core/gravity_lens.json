@@ -1,0 +1,11 @@
+{
+  "vertex": "arcane_terminus:origin_fullscreen",
+  "fragment": "arcane_terminus:gravity_lens",
+  "attributes": ["Position", "UV0"],
+  "samplers": [{"name": "SceneColor"}, {"name": "SceneDepth"}],
+  "uniforms": [
+    {"name": "Depth", "type": "float", "count": 3, "values": [-1, -0.1, 1]},
+    {"name": "Strength", "type": "float", "count": 1, "values": [0.1]},
+    {"name": "Lens", "type": "float", "count": 4, "values": [0, 0, 1, 1]}
+  ]
+}

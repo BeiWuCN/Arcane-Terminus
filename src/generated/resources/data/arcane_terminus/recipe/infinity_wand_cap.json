@@ -1,0 +1,39 @@
+{
+  "type": "avaritia:shaped_table",
+  "key": {
+    "B": {
+      "item": "avaritia:infinity"
+    },
+    "C": {
+      "item": "arcane_terminus:crystal_matrix_wand_cap"
+    },
+    "I": {
+      "item": "avaritia:infinity_ingot"
+    },
+    "P": {
+      "item": "arcane_terminus:infinity_plate"
+    },
+    "S": {
+      "item": "avaritia:eternal_singularity"
+    },
+    "X": {
+      "item": "arcane_terminus:infinitus_crystal"
+    }
+  },
+  "pattern": [
+    "BPPP     ",
+    "PBIIIP   ",
+    "PIIXXIIP ",
+    "PIXSXIIPP",
+    " IXXXBIIP",
+    " PIIBCIPP",
+    "  IIIIP  ",
+    "  PPIP   ",
+    "   PPP   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:infinity_wand_cap"
+  },
+  "tier": 4
+}

@@ -1,0 +1,31 @@
+{
+  "parent": "arcane_terminus:terminus/neutronium_crucible",
+  "criteria": {
+    "form": {
+      "conditions": {
+        "recipe_id": "arcane_terminus:dust_trigger/myriad_thaumatorium"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.myriad_thaumatorium.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:myriad_thaumatorium"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.myriad_thaumatorium"
+    }
+  },
+  "requirements": [
+    [
+      "form"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

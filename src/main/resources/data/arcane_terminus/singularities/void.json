@@ -1,0 +1,9 @@
+{
+  "displayName": "singularity.arcane_terminus.void",
+  "ingredient": {
+    "item": "thaumaturge:ingot_void"
+  },
+  "name": "arcane_terminus:void",
+  "overlayColor": 1318967,
+  "underlayColor": 461336
+}

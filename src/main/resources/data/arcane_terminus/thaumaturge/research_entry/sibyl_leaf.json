@@ -1,0 +1,86 @@
+{
+  "category": "arcane_terminus:arcane_terminus",
+  "name": "research.arcane_terminus.sibyl_leaf.title",
+  "parents": [
+    "arcane_terminus:infinitus_collector"
+  ],
+  "column": 2,
+  "row": 3,
+  "meta": [
+    "spiky",
+    "reverse",
+    "hidden"
+  ],
+  "icons": [
+    "arcane_terminus:sibyl_leaf"
+  ],
+  "stages": [
+    {
+      "text": "research.arcane_terminus.sibyl_leaf.stage_0",
+      "obtain": [
+        {
+          "items": [
+            "minecraft:oak_leaves"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "minecraft:paper"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "thaumaturge:shimmerleaf"
+          ],
+          "amount": 1
+        }
+      ],
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "arcane_terminus:arcane_terminus",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.arcane_terminus.sibyl_leaf.stage_1",
+      "recipes": [
+        "arcane_terminus:infusion/sibyl_leaf"
+      ],
+      "craft": [
+        {
+          "items": [
+            "arcane_terminus:sibyl_leaf"
+          ],
+          "amount": 1
+        }
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:lux",
+      "amount": 1
+    },
+    {
+      "aspect": "arcane_terminus:infinitas",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:vitreus",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:auram",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 1
+    }
+  ],
+  "complexity": 1
+}

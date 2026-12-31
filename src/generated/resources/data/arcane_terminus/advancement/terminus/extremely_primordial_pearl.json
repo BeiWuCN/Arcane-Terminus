@@ -1,0 +1,35 @@
+{
+  "parent": "arcane_terminus:terminus/akashic_record",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane_terminus:extremely_primordial_pearl"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.extremely_primordial_pearl.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:extremely_primordial_pearl"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.extremely_primordial_pearl"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

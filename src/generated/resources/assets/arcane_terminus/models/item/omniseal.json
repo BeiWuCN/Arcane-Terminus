@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "thaumaturge:item/seal_blank",
+    "layer1": "arcane_terminus:item/omniseal"
+  }
+}

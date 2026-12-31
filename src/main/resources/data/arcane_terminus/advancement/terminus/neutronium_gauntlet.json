@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "casters_gauntlet"
+    }
+  ],
+  "parent": "arcane_terminus:terminus/crystal_matrix_gauntlet",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "casters_gauntlet:casters_gauntlet_basic",
+            "components": {
+              "arcane_terminus:gauntlet_tier": "neutronium"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancement.arcane_terminus.neutronium_gauntlet"
+    },
+    "description": {
+      "translate": "advancement.arcane_terminus.neutronium_gauntlet.desc"
+    },
+    "icon": {
+      "id": "casters_gauntlet:casters_gauntlet_basic",
+      "components": {
+        "arcane_terminus:gauntlet_tier": "neutronium"
+      }
+    },
+    "frame": "goal",
+    "announce_to_chat": false
+  }
+}

@@ -1,0 +1,1 @@
+com.beiwu.arcaneterminus.compat.kubejs.ArcaneTerminusKubeJSPlugin

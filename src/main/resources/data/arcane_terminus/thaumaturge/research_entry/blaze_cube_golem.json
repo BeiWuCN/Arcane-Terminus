@@ -1,0 +1,79 @@
+{
+  "category": "arcane_terminus:arcane_terminus",
+  "name": "research.arcane_terminus.blaze_cube_golem.title",
+  "parents": [
+    "arcane_terminus:what_is_infinity",
+    "thaumaturge:mat_stud_thaumium"
+  ],
+  "column": -10,
+  "row": -2,
+  "meta": [
+    "reverse"
+  ],
+  "icons": [
+    "thaumaturge:golem"
+  ],
+  "stages": [
+    {
+      "text": "research.arcane_terminus.blaze_cube_golem.notes",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "arcane_terminus:arcane_terminus",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "avaritia:blaze_cube"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "thaumaturge:mechanism_complex"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.arcane_terminus.blaze_cube_golem.stage_0",
+      "recipes": [
+        "thaumaturge:arcane_workbench/mechanism_complex"
+      ]
+    }
+  ],
+  "complexity": 2,
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:alkimia",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 1
+    }
+  ]
+}

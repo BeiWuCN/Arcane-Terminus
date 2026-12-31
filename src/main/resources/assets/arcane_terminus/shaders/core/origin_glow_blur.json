@@ -1,0 +1,24 @@
+{
+  "vertex": "arcane_terminus:origin_fullscreen",
+  "fragment": "arcane_terminus:origin_glow_blur",
+  "attributes": [
+    "Position",
+    "UV0"
+  ],
+  "samplers": [
+    {
+      "name": "Source"
+    }
+  ],
+  "uniforms": [
+    {
+      "name": "Direction",
+      "type": "float",
+      "count": 2,
+      "values": [
+        0,
+        0
+      ]
+    }
+  ]
+}

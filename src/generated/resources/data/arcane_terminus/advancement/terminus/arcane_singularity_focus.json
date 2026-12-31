@@ -1,0 +1,35 @@
+{
+  "parent": "arcane_terminus:terminus/neutronium_wand_rod",
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane_terminus:arcane_singularity_focus"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancement.arcane_terminus.arcane_singularity_focus.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:arcane_singularity_focus"
+    },
+    "title": {
+      "translate": "advancement.arcane_terminus.arcane_singularity_focus"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

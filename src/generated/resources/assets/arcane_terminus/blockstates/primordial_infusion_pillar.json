@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "arcane_terminus:block/primordial_infusion_pillar",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "arcane_terminus:block/primordial_infusion_pillar"
+    },
+    "facing=south": {
+      "model": "arcane_terminus:block/primordial_infusion_pillar",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "arcane_terminus:block/primordial_infusion_pillar",
+      "y": 270
+    }
+  }
+}

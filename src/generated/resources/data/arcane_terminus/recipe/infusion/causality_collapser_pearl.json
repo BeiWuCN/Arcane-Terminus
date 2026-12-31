@@ -1,0 +1,81 @@
+{
+  "type": "arcane_terminus:limit_matrix_infusion",
+  "aspects": [
+    {
+      "amount": 2500,
+      "aspect": "arcane_terminus:spatiotempus"
+    },
+    {
+      "amount": 6000,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:alienis"
+    },
+    {
+      "amount": 2000,
+      "aspect": "arcane_terminus:cosmos"
+    },
+    {
+      "amount": 1500,
+      "aspect": "thaumaturge:motus"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 1000,
+      "aspect": "arcane_terminus:terminus"
+    }
+  ],
+  "catalyst": {
+    "item": "avaritia:endest_pearl"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:causality_collapser"
+    },
+    {
+      "item": "thaumaturge:morphic_resonator"
+    },
+    {
+      "item": "avaritia:neutron_ingot"
+    },
+    {
+      "item": "thaumaturge:void_seed"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "thaumaturge:causality_collapser"
+    },
+    {
+      "item": "thaumaturge:salis_mundus"
+    },
+    {
+      "item": "avaritia:neutron_ingot"
+    },
+    {
+      "item": "thaumaturge:void_seed"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    }
+  ],
+  "instability": 10,
+  "research": {
+    "entry": "arcane_terminus:causality_collapser_pearl",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:causality_collapser_pearl"
+  }
+}

@@ -1,9 +1,0 @@
-{
-  "model": {
-    "type": "avaritia:halo",
-    "model": "thaumicavaritia:item/arcane_singularity_focus",
-    "pulse": false,
-    "size": 6,
-    "texture": "avaritia:misc/halo"
-  }
-}

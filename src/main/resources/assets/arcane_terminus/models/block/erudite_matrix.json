@@ -1,0 +1,140 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "box": "arcane_terminus:block/erudite_matrix",
+    "particle": "#box"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "to": [
+        11,
+        3,
+        11
+      ],
+      "faces": {
+        "east": {
+          "texture": "#box",
+          "uv": [
+            10,
+            13,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#box",
+          "uv": [
+            10,
+            13,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#box",
+          "uv": [
+            10,
+            13,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#box",
+          "uv": [
+            10,
+            13,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#box",
+          "uv": [
+            10,
+            0,
+            16,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        3,
+        3
+      ],
+      "to": [
+        13,
+        13,
+        13
+      ],
+      "faces": {
+        "east": {
+          "texture": "#box",
+          "uv": [
+            0,
+            6,
+            10,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#box",
+          "uv": [
+            0,
+            6,
+            10,
+            16
+          ],
+          "rotation": 270
+        },
+        "west": {
+          "texture": "#box",
+          "uv": [
+            0,
+            6,
+            10,
+            16
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#box",
+          "uv": [
+            0,
+            6,
+            10,
+            16
+          ],
+          "rotation": 90
+        },
+        "up": {
+          "texture": "#box",
+          "uv": [
+            0,
+            16,
+            10,
+            6
+          ]
+        },
+        "down": {
+          "texture": "#box",
+          "uv": [
+            0,
+            6,
+            10,
+            16
+          ]
+        }
+      }
+    }
+  ],
+  "ambientocclusion": false
+}

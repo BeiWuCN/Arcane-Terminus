@@ -1,0 +1,95 @@
+{
+  "type": "arcane_terminus:limit_matrix_infusion",
+  "aspects": [
+    {
+      "amount": 8000,
+      "aspect": "thaumaturge:alkimia"
+    },
+    {
+      "amount": 5000,
+      "aspect": "arcane_terminus:cosmos"
+    },
+    {
+      "amount": 6000,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:machina"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 1500,
+      "aspect": "arcane_terminus:spatiotempus"
+    },
+    {
+      "amount": 2000,
+      "aspect": "thaumaturge:metallum"
+    },
+    {
+      "amount": 500,
+      "aspect": "arcane_terminus:infinitas"
+    },
+    {
+      "amount": 500,
+      "aspect": "arcane_terminus:terminus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:smelter_void"
+  },
+  "components": [
+    {
+      "item": "avaritia:dense_neutron_collector"
+    },
+    {
+      "item": "avaritia:neutron"
+    },
+    {
+      "item": "arcane_terminus:infinity_plate"
+    },
+    {
+      "item": "arcane_terminus:limit_alchemical_construct"
+    },
+    {
+      "item": "avaritia:neutron"
+    },
+    {
+      "item": "arcane_terminus:infinity_plate"
+    },
+    {
+      "item": "avaritia:dense_neutron_compressor"
+    },
+    {
+      "item": "avaritia:neutron"
+    },
+    {
+      "item": "arcane_terminus:infinity_plate"
+    },
+    {
+      "item": "arcane_terminus:limit_alchemical_construct"
+    },
+    {
+      "item": "avaritia:neutron"
+    },
+    {
+      "item": "arcane_terminus:infinity_plate"
+    }
+  ],
+  "instability": 9,
+  "research": {
+    "entry": "arcane_terminus:cosmic_neutronium_essentia_smeltery",
+    "stage": 2
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:cosmic_neutronium_essentia_smeltery"
+  }
+}

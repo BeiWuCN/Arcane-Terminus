@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "type": "arcane_terminus:gauntlet_parts"
+    },
+    {
+      "type": "minecraft:paletted_permutations",
+      "textures": [
+        "arcane_terminus:block/nine_realms_furnace",
+        "arcane_terminus:block/nine_realms_furnace_mouth"
+      ],
+      "palette_key": "arcane_terminus:palette/furnace_ember",
+      "permutations": {
+        "ice": "arcane_terminus:palette/furnace_ice"
+      }
+    }
+  ]
+}

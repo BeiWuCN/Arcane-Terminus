@@ -1,0 +1,101 @@
+{
+  "category": "arcane_terminus:arcane_terminus",
+  "name": "block.arcane_terminus.infinitus_collector_endless",
+  "parents": [
+    "arcane_terminus:infinitus_collector_dense",
+    "arcane_terminus:iridescent_white_hole",
+    "~arcane_terminus:pulvis_philosophorum"
+  ],
+  "column": 13,
+  "row": 0,
+  "meta": [
+    "hex"
+  ],
+  "icons": [
+    "arcane_terminus:infinitus_collector_endless"
+  ],
+  "stages": [
+    {
+      "text": "research.arcane_terminus.infinitus_collector_endless.notes",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "arcane_terminus:arcane_terminus",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "arcane_terminus:iridescent_white_hole"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "arcane_terminus:pulvis_philosophorum"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.arcane_terminus.infinitus_collector_endless.stage_0",
+      "recipes": [
+        "arcane_terminus:infinitus_collector_endless",
+        "arcane_terminus:collection/infinitus_collector_endless"
+      ],
+      "craft": [
+        {
+          "items": [
+            "arcane_terminus:infinitus_collector_endless"
+          ],
+          "amount": 1
+        }
+      ]
+    }
+  ],
+  "complexity": 3,
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 1
+    },
+    {
+      "aspect": "arcane_terminus:infinitas",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:auram",
+      "amount": 1
+    },
+    {
+      "aspect": "arcane_terminus:spatiotempus",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:vinculum",
+      "amount": 1
+    },
+    {
+      "aspect": "arcane_terminus:cosmos",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 1
+    }
+  ]
+}

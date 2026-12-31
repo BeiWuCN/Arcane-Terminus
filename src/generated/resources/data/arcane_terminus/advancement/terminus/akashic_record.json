@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "obtain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane_terminus:akashic_record"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "arcane_terminus:textures/block/neutron.png",
+    "description": {
+      "translate": "advancement.arcane_terminus.akashic_record.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "arcane_terminus:akashic_record"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancement.arcane_terminus.akashic_record"
+    }
+  },
+  "requirements": [
+    [
+      "obtain"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

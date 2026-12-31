@@ -1,40 +1,103 @@
 {
-  "type": "thaumaturge:infusion",
+  "type": "arcane_terminus:limit_matrix_infusion",
   "aspects": [
     {
-      "amount": 160,
-      "aspect": "thaumaturge:auram"
-    },
-    {
-      "amount": 160,
-      "aspect": "thaumaturge:praecantatio"
-    },
-    {
-      "amount": 160,
+      "amount": 6000,
       "aspect": "thaumaturge:vacuos"
     },
     {
-      "amount": 160,
-      "aspect": "thaumaturge:alienis"
+      "amount": 2000,
+      "aspect": "thaumaturge:praecantatio"
     },
     {
-      "amount": 4,
-      "aspect": "thaumicavaritia:infinitus"
+      "amount": 1500,
+      "aspect": "thaumaturge:alkimia"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:vitreus"
+    },
+    {
+      "amount": 1000,
+      "aspect": "thaumaturge:permutatio"
+    },
+    {
+      "amount": 2500,
+      "aspect": "arcane_terminus:spatiotempus"
+    },
+    {
+      "amount": 2000,
+      "aspect": "arcane_terminus:cosmos"
+    },
+    {
+      "amount": 1000,
+      "aspect": "arcane_terminus:infinitas"
+    },
+    {
+      "amount": 500,
+      "aspect": "arcane_terminus:terminus"
     }
   ],
-  "catalyst": "thaumaturge:jar_void",
+  "catalyst": {
+    "item": "thaumaturge:jar_void"
+  },
   "components": [
-    "thaumaturge:primordial_pearl",
-    "thaumaturge:salis_mundus",
-    "thaumaturge:primordial_pearl",
-    "thaumaturge:salis_mundus",
-    "thaumaturge:primordial_pearl",
-    "thaumaturge:salis_mundus",
-    "thaumaturge:primordial_pearl",
-    "thaumaturge:salis_mundus"
+    {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:void"
+      },
+      "items": "avaritia:singularity"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "avaritia:crystal_matrix"
+    },
+    {
+      "item": "thaumaturge:essentia_reservoir"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "avaritia:crystal_matrix"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "avaritia:singularity_id": "arcane_terminus:void"
+      },
+      "items": "avaritia:singularity"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "avaritia:crystal_matrix"
+    },
+    {
+      "item": "thaumaturge:essentia_reservoir"
+    },
+    {
+      "item": "arcane_terminus:infinitus_crystal"
+    },
+    {
+      "item": "avaritia:crystal_matrix"
+    }
   ],
-  "instability": 6,
+  "instability": 8,
+  "research": {
+    "entry": "arcane_terminus:origin_jar",
+    "stage": 2
+  },
   "result": {
+    "count": 1,
     "id": "thaumaturge:jar_creative"
   }
 }

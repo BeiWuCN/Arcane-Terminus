@@ -1,0 +1,10 @@
+{
+  "loader": "thaumaturge:mesh",
+  "parent": "block/block",
+  "model": "thaumaturge:models/mesh/arcane_workbench_charger.ttmesh",
+  "corner_space": true,
+  "textures": {
+    "texture": "arcane_terminus:block/infinity_charger",
+    "particle": "#texture"
+  }
+}

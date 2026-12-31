@@ -1,0 +1,79 @@
+{
+  "type": "arcane_terminus:limit_matrix_infusion",
+  "aspects": [
+    {
+      "amount": 2048,
+      "aspect": "thaumaturge:machina"
+    },
+    {
+      "amount": 2048,
+      "aspect": "thaumaturge:cognitio"
+    },
+    {
+      "amount": 1024,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 2048,
+      "aspect": "thaumaturge:motus"
+    },
+    {
+      "amount": 2500,
+      "aspect": "arcane_terminus:spatiotempus"
+    },
+    {
+      "amount": 1000,
+      "aspect": "arcane_terminus:infinitas"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_pickup_advanced"
+  },
+  "components": [
+    {
+      "item": "arcane_terminus:infinity_plate"
+    },
+    {
+      "item": "thaumaturge:seal_fill_advanced"
+    },
+    {
+      "item": "thaumaturge:seal_empty_advanced"
+    },
+    {
+      "item": "thaumaturge:seal_provider"
+    },
+    {
+      "item": "thaumaturge:seal_stock"
+    },
+    {
+      "item": "thaumaturge:seal_harvest"
+    },
+    {
+      "item": "arcane_terminus:infinity_plate"
+    },
+    {
+      "item": "thaumaturge:seal_lumber"
+    },
+    {
+      "item": "thaumaturge:seal_breaker_advanced"
+    },
+    {
+      "item": "thaumaturge:seal_use"
+    },
+    {
+      "item": "thaumaturge:seal_guard_advanced"
+    },
+    {
+      "item": "thaumaturge:seal_butcher"
+    }
+  ],
+  "instability": 12,
+  "research": {
+    "entry": "arcane_terminus:omniseal",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:omniseal"
+  }
+}

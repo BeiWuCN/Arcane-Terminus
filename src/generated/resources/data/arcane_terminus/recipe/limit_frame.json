@@ -1,0 +1,39 @@
+{
+  "type": "avaritia:shaped_table",
+  "key": {
+    "B": {
+      "item": "minecraft:bedrock"
+    },
+    "D": {
+      "item": "minecraft:reinforced_deepslate"
+    },
+    "G": {
+      "item": "avaritia:neutron_gear"
+    },
+    "N": {
+      "item": "minecraft:netherite_block"
+    },
+    "P": {
+      "item": "arcane_terminus:neutron_plate"
+    },
+    "S": {
+      "item": "arcane_terminus:primordial_stone"
+    }
+  },
+  "pattern": [
+    "NNPNNNPNN",
+    "N   G   N",
+    "N GDDDG N",
+    "P DDBDD P",
+    "NGDBSBDGN",
+    "P DDBDD P",
+    "N GDDDG N",
+    "N   G   N",
+    "NNPNNNPNN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "arcane_terminus:limit_frame"
+  },
+  "tier": 4
+}

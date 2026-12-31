@@ -1,0 +1,25 @@
+{
+  "type": "avaritia:extreme_smithing",
+  "template": {
+    "item": "avaritia:upgrade_smithing_template"
+  },
+  "base": {
+    "item": "arcane_terminus:infinitus_collector_dense"
+  },
+  "addition": [
+    {
+      "item": "arcane_terminus:pulvis_philosophorum"
+    },
+    {
+      "item": "arcane_terminus:limit_alchemical_construct"
+    },
+    {
+      "item": "arcane_terminus:iridescent_white_hole"
+    }
+  ],
+  "result": {
+    "id": "arcane_terminus:infinitus_collector_endless",
+    "count": 1
+  }
+}
+

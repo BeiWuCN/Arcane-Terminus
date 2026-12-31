@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "arcane_terminus:block/origin_white_hole_core"
+  }
+}

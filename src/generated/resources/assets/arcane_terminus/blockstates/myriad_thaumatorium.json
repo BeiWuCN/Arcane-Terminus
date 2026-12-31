@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "arcane_terminus:block/myriad_thaumatorium",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "arcane_terminus:block/myriad_thaumatorium"
+    },
+    "facing=south": {
+      "model": "arcane_terminus:block/myriad_thaumatorium",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "arcane_terminus:block/myriad_thaumatorium",
+      "y": 270
+    }
+  }
+}

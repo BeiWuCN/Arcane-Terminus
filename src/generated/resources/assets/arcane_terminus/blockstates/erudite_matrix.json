@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "arcane_terminus:block/erudite_matrix"
+    },
+    "facing=east": {
+      "model": "arcane_terminus:block/erudite_matrix",
+      "x": 90,
+      "y": 270
+    },
+    "facing=north": {
+      "model": "arcane_terminus:block/erudite_matrix",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south": {
+      "model": "arcane_terminus:block/erudite_matrix",
+      "x": 90
+    },
+    "facing=up": {
+      "model": "arcane_terminus:block/erudite_matrix",
+      "x": 180
+    },
+    "facing=west": {
+      "model": "arcane_terminus:block/erudite_matrix",
+      "x": 90,
+      "y": 90
+    }
+  }
+}
