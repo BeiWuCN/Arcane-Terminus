@@ -2,15 +2,19 @@
 
 **Minecraft 1.21.1 · NeoForge**
 
-These examples let you grow budding amethyst with Pulvis Philosophorum and infuse a recovery compass at a Transfinite Matrix. Choose one set of examples to avoid duplicate recipes.
+These examples let you grow budding amethyst with Pulvis Philosophorum and infuse a recovery compass at a Transfinite Matrix. The [Furnace of the Nine Realms](#furnace-of-the-nine-realms) examples show how to give the same input different outputs in each state. Choose one method per recipe to avoid duplicates.
 
-- [KubeJS with KubeJS Thaumaturge](#with-kubejs-thaumaturge) can define everything in one script.
-- [Data packs](#data-pack), [KubeJS alone](#without-kubejs-thaumaturge) and [CraftTweaker](#crafttweaker) use the [blueprint file](#blueprint) below.
+- [KubeJS with KubeJS Thaumaturge](#with-kubejs-thaumaturge) can define the amethyst blueprint and both original recipes in one script.
+- [Data packs](#data-pack), [KubeJS alone](#without-kubejs-thaumaturge) and [CraftTweaker](#crafttweaker) need the [blueprint file](#blueprint) only for budding amethyst.
+
+## Custom recipe types
 
 | Recipe type | What it requires |
 | --- | --- |
 | `arcane_terminus:pulvis_dust_trigger_multiblock` | Only Pulvis Philosophorum can activate this Thaumaturge multiblock. Salis Mundus cannot. |
 | `arcane_terminus:limit_matrix_infusion` | A Transfinite Matrix. A standard Runic Matrix cannot start it. |
+| `arcane_terminus:nine_realms_stellar` | Furnace of the Nine Realms in its stellar state. |
+| `arcane_terminus:nine_realms_black_hole` | Furnace of the Nine Realms in its black hole state. |
 
 ## Blueprint
 
@@ -142,6 +146,8 @@ The two methods take the same arguments as their Thaumaturge counterparts. Both 
 
 After editing `ServerEvents.registry`, reopen the world or restart the server. Changes inside `ServerEvents.recipes` take effect on `/reload`.
 
+For both [furnace recipes](#furnace-recipes-with-kubejs), use `event.custom` with the recipe type IDs listed above.
+
 ### Without KubeJS Thaumaturge
 
 Use `event.custom` in `kubejs/server_scripts/terminus.js` and supply the [blueprint](#blueprint) in a data pack.
@@ -194,9 +200,91 @@ Save as `scripts/terminus.zs`. The recipe manager supplies the type. The amethys
 });
 ```
 
+## Furnace of the Nine Realms
+
+Try the same input in both states. In the **stellar state**, 4 coal yield 2 blaze powder. In the **black hole state**, 64 coal yield 1 diamond. These are example recipes you can add to your pack.
+
+A matching custom recipe takes priority over the furnace’s usual processing in that state. The outer `count` sets the input quantity (1–9,000, default 1). The `count` inside `result` sets the output quantity, up to one stack. Neither recipe needs a blueprint.
+
+### Furnace data pack recipes
+
+Use the [pack.mcmeta](#blueprint) above and save each recipe in its own file.
+
+**Stellar state** · `data/example/recipe/nine_realms_stellar.json`
+
+```json
+{
+  "type": "arcane_terminus:nine_realms_stellar",
+  "ingredient": {
+    "item": "minecraft:coal"
+  },
+  "count": 4,
+  "result": {
+    "id": "minecraft:blaze_powder",
+    "count": 2
+  }
+}
+```
+
+**Black hole state** · `data/example/recipe/nine_realms_black_hole.json`
+
+```json
+{
+  "type": "arcane_terminus:nine_realms_black_hole",
+  "ingredient": {
+    "item": "minecraft:coal"
+  },
+  "count": 64,
+  "result": {
+    "id": "minecraft:diamond",
+    "count": 1
+  }
+}
+```
+
+### Furnace recipes with KubeJS
+
+Save as `kubejs/server_scripts/nine_realms.js`. This works with or without KubeJS Thaumaturge.
+
+```js
+ServerEvents.recipes(event => {
+  event.custom({
+    type: 'arcane_terminus:nine_realms_stellar',
+    ingredient: { item: 'minecraft:coal' },
+    count: 4,
+    result: { id: 'minecraft:blaze_powder', count: 2 }
+  }).id('example:nine_realms_stellar')
+
+  event.custom({
+    type: 'arcane_terminus:nine_realms_black_hole',
+    ingredient: { item: 'minecraft:coal' },
+    count: 64,
+    result: { id: 'minecraft:diamond', count: 1 }
+  }).id('example:nine_realms_black_hole')
+})
+```
+
+### Furnace recipes with CraftTweaker
+
+Save as `scripts/nine_realms.zs`.
+
+```zenscript
+<recipetype:arcane_terminus:nine_realms_stellar>.addJsonRecipe("nine_realms_stellar", {
+    "ingredient": {"item": "minecraft:coal"},
+    "count": 4,
+    "result": {"id": "minecraft:blaze_powder", "count": 2}
+});
+
+<recipetype:arcane_terminus:nine_realms_black_hole>.addJsonRecipe("nine_realms_black_hole", {
+    "ingredient": {"item": "minecraft:coal"},
+    "count": 64,
+    "result": {"id": "minecraft:diamond", "count": 1}
+});
+```
+
 ## Research requirements
 
-Both types accept Thaumaturge’s optional `research` field. Add it at the top level of the recipe to require completion of the Infusion research.
+Only the multiblock and infusion recipes accept Thaumaturge’s optional `research` field. Add it at the top level of the recipe to require completion of the Infusion research.
 
 `"research": {"entry": "thaumaturge:infusion"}`
 
