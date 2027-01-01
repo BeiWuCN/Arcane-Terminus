@@ -204,7 +204,35 @@ Save as `scripts/terminus.zs`. The recipe manager supplies the type. The amethys
 
 Try the same input in both states. In the **stellar state**, 4 coal yield 2 blaze powder. In the **black hole state**, 64 coal yield 1 diamond. These are example recipes you can add to your pack.
 
-A matching custom recipe takes priority over the furnace’s usual processing in that state. The outer `count` sets the input quantity (1–9,000, default 1). The `count` inside `result` sets the output quantity, up to one stack. Neither recipe needs a blueprint.
+A matching custom recipe takes priority over the furnace’s usual processing in that state. The outer `count` sets the input quantity (1–9,000, default 1). The `count` inside `result` sets the output quantity, up to one stack. Neither recipe needs a blueprint. For extra drops from ordinary smelting, see [Stellar by-products](#stellar-by-products).
+
+### Stellar by-products
+
+To add a by-product, keep the normal smelting recipe for the main output and add an entry to Thaumaturge’s Infernal Furnace data map. Both furnaces share this map, so the change also affects the Infernal Furnace.
+
+**Custom recipes take priority.** Both `nine_realms_stellar` and `nine_realms_black_hole` produce only their declared `result`. A custom stellar recipe for the same input skips the normal smelting bonuses. Black hole compression never rolls for by-products.
+
+Save this example as `data/thaumaturge/data_maps/item/infernal_bonus.json` in your data pack.
+
+```json
+{
+  "values": {
+    "minecraft:sand": [
+      {
+        "items": "minecraft:quartz",
+        "count": 1,
+        "chance": 0.01
+      }
+    ]
+  }
+}
+```
+
+With normal sand-to-glass smelting, each sand still yields glass. In the stellar state, each sand also has an **81% chance** to yield one Nether Quartz.
+
+- Use the smelting input as the key, not the output. A raw material block unpacked into nine units gets nine rolls per entry.
+- The furnace rolls each entry independently. It multiplies the base `chance` by 81, capped at 100%. For example, a 2% base chance guarantees a drop.
+- The multiplier affects the chance only. On success the furnace picks one item from `items` and awards the specified `count`. Use separate entries for by-products that can drop together.
 
 ### Furnace data pack recipes
 
