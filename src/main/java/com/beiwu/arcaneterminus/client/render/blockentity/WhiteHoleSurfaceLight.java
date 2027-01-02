@@ -128,9 +128,12 @@ public final class WhiteHoleSurfaceLight {
                 Vec3 face = center.add(normal.scale(0.5 + FACE_OFFSET));
                 Vec3 toLight = origin.subtract(face);
                 double planeDistance = toLight.dot(normal);
-                if (planeDistance <= 0 || toLight.lengthSqr() >= (WHITE_HOLE_RADIUS + 0.75) * (WHITE_HOLE_RADIUS + 0.75)
-                        || level.clip(new ClipContext(origin, face, ClipContext.Block.COLLIDER,
-                        ClipContext.Fluid.NONE, CollisionContext.empty())).getType() != HitResult.Type.MISS) {
+                if (planeDistance <= 0 || toLight.lengthSqr() >= (WHITE_HOLE_RADIUS + 0.75) * (WHITE_HOLE_RADIUS + 0.75)) {
+                    continue;
+                }
+                var hit = level.clip(new ClipContext(face, origin, ClipContext.Block.COLLIDER,
+                        ClipContext.Fluid.NONE, CollisionContext.empty()));
+                if (hit.getType() != HitResult.Type.MISS && !hit.getBlockPos().equals(source)) {
                     continue;
                 }
                 Vec3 across = direction.getAxis() == Direction.Axis.X ? new Vec3(0, 0, 0.5) : new Vec3(0.5, 0, 0);

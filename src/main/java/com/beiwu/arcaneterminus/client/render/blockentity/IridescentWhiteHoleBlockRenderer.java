@@ -1,6 +1,10 @@
 package com.beiwu.arcaneterminus.client.render.blockentity;
 
 import com.beiwu.arcaneterminus.client.IngotPalette;
+import com.mojang.blaze3d.vertex.DefaultVertexFormat;
+import com.mojang.blaze3d.vertex.VertexFormat;
+import java.util.OptionalDouble;
+import net.minecraft.client.renderer.RenderStateShard;
 import net.minecraft.client.renderer.RenderType;
 import com.beiwu.arcaneterminus.block.IridescentWhiteHoleBlockEntity;
 import com.beiwu.arcaneterminus.client.render.blackhole.PrismBlackHoleRenderer;
@@ -16,12 +20,23 @@ import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 import net.minecraft.core.SectionPos;
 import net.minecraft.world.level.ChunkPos;
-import net.minecraft.world.level.block.Blocks;
+
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.network.PacketDistributor;
 
 public final class IridescentWhiteHoleBlockRenderer implements BlockEntityRenderer<IridescentWhiteHoleBlockEntity> {
+    private static final RenderType SOURCE_FRAME = RenderType.create(
+            "arcane_terminus_white_hole_frame", DefaultVertexFormat.POSITION_COLOR_NORMAL, VertexFormat.Mode.LINES, 1536,
+            RenderType.CompositeState.builder()
+                    .setShaderState(RenderStateShard.RENDERTYPE_LINES_SHADER)
+                    .setLineState(new RenderStateShard.LineStateShard(OptionalDouble.of(3.0)))
+                    .setLayeringState(RenderStateShard.VIEW_OFFSET_Z_LAYERING)
+                    .setTransparencyState(RenderStateShard.TRANSLUCENT_TRANSPARENCY)
+                    .setOutputState(RenderStateShard.ITEM_ENTITY_TARGET)
+                    .setWriteMaskState(RenderStateShard.COLOR_DEPTH_WRITE)
+                    .setCullState(RenderStateShard.NO_CULL)
+                    .createCompositeState(false));
     private static final float CORE_HALF_SIZE = 7F / 32F;
     private int lastSightTick = -20;
 
@@ -29,7 +44,7 @@ public final class IridescentWhiteHoleBlockRenderer implements BlockEntityRender
 
     private static boolean isEnlarged(IridescentWhiteHoleBlockEntity hole) {
         var level = hole.getLevel();
-        return level != null && level.getBlockState(hole.getBlockPos().below()).is(Blocks.REDSTONE_BLOCK);
+        return level != null && WhiteHoleSightPayload.isRaised(level, hole.getBlockPos());
     }
 
     @Override
@@ -51,15 +66,19 @@ public final class IridescentWhiteHoleBlockRenderer implements BlockEntityRender
         }
         renderPrism(pose, buffers, overlay, scale, lift);
         if (hole.getLevel() != null) {
-            if (ATClientConfigs.WHITE_HOLE_HALO.getAsBoolean()) StellarVolumeRenderer.whiteHole(center, scale);
-            if (scale == WhiteHoleSightPayload.BASE_SCALE && ATClientConfigs.WHITE_HOLE_LIGHT.getAsBoolean()) {
+            boolean halo = ATClientConfigs.WHITE_HOLE_HALO.getAsBoolean();
+            boolean lighting = ATClientConfigs.WHITE_HOLE_LIGHT.getAsBoolean();
+            if (halo || (enlarged && lighting)) {
+                StellarVolumeRenderer.whiteHole(center, scale, halo, enlarged && lighting);
+            }
+            if (!enlarged && lighting) {
                 WhiteHoleSurfaceLight.enqueue(center);
             }
         }
     }
 
     private static void drawSourceFrame(PoseStack pose, MultiBufferSource buffers, double phase) {
-        var lines = buffers.getBuffer(RenderType.lines());
+        var lines = buffers.getBuffer(SOURCE_FRAME);
         var transform = pose.last();
         for (int axis = 1; axis <= 4; axis <<= 1) {
             int dx = axis & 1;
@@ -73,7 +92,7 @@ public final class IridescentWhiteHoleBlockRenderer implements BlockEntityRender
                     int y = (vertex >> 1) & 1;
                     int z = vertex >> 2;
                     int color = IngotPalette.color(phase + x * 0.25 + y * 0.375 + z * 0.125);
-                    lines.addVertex(transform, x, y, z).setColor(0xFF000000 | color).setNormal(transform, dx, dy, dz);
+                    lines.addVertex(transform, x * 3 - 1, y * 3 - 1, z * 3 - 1).setColor(0xFF000000 | color).setNormal(transform, dx, dy, dz);
                 }
             }
         }
@@ -107,7 +126,8 @@ public final class IridescentWhiteHoleBlockRenderer implements BlockEntityRender
     public AABB getRenderBoundingBox(IridescentWhiteHoleBlockEntity hole) {
         boolean enlarged = isEnlarged(hole);
         float scale = enlarged ? hole.settings().scale() : WhiteHoleSightPayload.BASE_SCALE;
-        double diameter = 2 * scale * (ATClientConfigs.WHITE_HOLE_HALO.getAsBoolean() ? StellarVolumeRenderer.WHITE_HOLE_RADIUS : 1);
+        boolean radiance = ATClientConfigs.WHITE_HOLE_HALO.getAsBoolean() || ATClientConfigs.WHITE_HOLE_LIGHT.getAsBoolean();
+        double diameter = 2 * scale * (radiance ? StellarVolumeRenderer.WHITE_HOLE_RADIUS : 1);
         Vec3 center = hole.getBlockPos().getCenter().add(0, enlarged ? WhiteHoleSightPayload.lift(scale, hole.settings().clearance()) : 0, 0);
         return AABB.ofSize(center, diameter, diameter, diameter).minmax(new AABB(hole.getBlockPos()));
     }

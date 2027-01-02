@@ -8,7 +8,7 @@ import com.leclowndu93150.thaumaturge.content.essentia.jar.JarItem;
 import com.leclowndu93150.thaumaturge.content.essentia.smeltery.BlockEntityAlembic;
 import com.leclowndu93150.thaumaturge.content.essentia.storage.SingleAspectItemStorage;
 import com.leclowndu93150.thaumaturge.registry.TTSounds;
-import net.minecraft.ChatFormatting;
+
 import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundSource;
@@ -51,7 +51,6 @@ public final class EssentiaJarItem extends JarItem {
         super.appendHoverText(stack, context, lines, flag);
         var contents = ComponentEssentia.jar(stack).getAspects();
         if (!contents.isEmpty()) lines.add(AspectComponents.name(contents.entries().getFirst().aspect()));
-        lines.add(status(contents.totalAmount(), capacity()).copy().withStyle(ChatFormatting.GRAY));
     }
 
     @Override

@@ -29,6 +29,11 @@ public final class ATNetwork {
                 (data, context) -> data.apply((ServerPlayer) context.player()));
         registrar.playToServer(WhiteHoleSightPayload.TYPE, WhiteHoleSightPayload.CODEC,
                 (data, context) -> data.check((ServerPlayer) context.player()));
+        registrar.playToClient(BlastCompletePayload.TYPE, BlastCompletePayload.CODEC, (data, context) -> {
+            if (context.player().level().dimension().location().equals(data.dimension())) {
+                net.minecraft.client.Minecraft.getInstance().levelRenderer.needsUpdate();
+            }
+        });
         registrar.playToClient(AegisRefillPayload.TYPE, AegisRefillPayload.CODEC,
                 (data, context) -> AegisAnimation.start(context.player(), data));
         registrar.playToClient(CollectorCostsPayload.TYPE, CollectorCostsPayload.CODEC,

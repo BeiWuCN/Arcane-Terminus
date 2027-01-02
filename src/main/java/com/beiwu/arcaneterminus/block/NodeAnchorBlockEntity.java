@@ -43,6 +43,11 @@ public class NodeAnchorBlockEntity extends AbstractSyncedBlockEntity {
         var data = node.getPersistentData();
         long tick = level.getGameTime();
         if (data.contains(LAST) && data.getLong(LAST) == tick) return progress(node) == DURATION;
+        for (var entry : node.getAspectsBase().entries()) {
+            if (entry.amount() > 0 && node.amountOf(entry.aspect()) == 0) {
+                node.fill(entry.aspect(), 1);
+            }
+        }
         int count = progress(node);
         if (count >= DURATION && node.isEnergized() && node.getNodeType() == NodeType.PURE
                 && node.getNodeModifier() == NodeModifier.BRIGHT) return true;

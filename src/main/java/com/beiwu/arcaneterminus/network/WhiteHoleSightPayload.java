@@ -34,6 +34,11 @@ public record WhiteHoleSightPayload(ResourceLocation dimension, BlockPos source,
         return TYPE;
     }
 
+    public static boolean isRaised(net.minecraft.world.level.BlockGetter level, BlockPos source) {
+        return level.getBlockState(source.below(2)).is(Blocks.REDSTONE_BLOCK)
+                || level.getBlockState(source.below()).is(Blocks.REDSTONE_BLOCK);
+    }
+
     public static double lift(float scale, int clearance) {
         return 0.5 + clearance + RADIUS * scale;
     }
@@ -54,7 +59,7 @@ public record WhiteHoleSightPayload(ResourceLocation dimension, BlockPos source,
                 || !level.getBlockState(source).is(ATBlocks.IRIDESCENT_WHITE_HOLE.get())) return;
 
         if (!(level.getBlockEntity(source) instanceof IridescentWhiteHoleBlockEntity hole)) return;
-        boolean raised = level.getBlockState(source.below()).is(Blocks.REDSTONE_BLOCK);
+        boolean raised = isRaised(level, source);
         if (scale != (raised ? hole.settings().scale() : BASE_SCALE)
                 || clearance != (raised ? hole.settings().clearance() : 0)) return;
         Vec3 center = source.getCenter().add(0, raised ? lift(scale, clearance) : 0, 0);

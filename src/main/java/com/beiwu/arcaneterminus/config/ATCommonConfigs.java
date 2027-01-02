@@ -11,7 +11,7 @@ public final class ATCommonConfigs {
     public static final ModConfigSpec.BooleanValue INFER_EXTERNAL_ASPECTS = COMMON
             .comment("Infer Spacetime or Cosmos from item function, derived aspect totals and variety.",
                     "Explicit aspect mappings take priority. Restart the server after changing this setting.")
-            .define("infer_external_aspects", false);
+            .define("infer_external_aspects", true);
 
     public ATCommonConfigs() {
     }

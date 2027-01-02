@@ -2,6 +2,7 @@ package com.beiwu.arcaneterminus.mixin.client;
 
 import com.beiwu.arcaneterminus.client.CollectorPage;
 import com.beiwu.arcaneterminus.client.CollapsePage;
+import com.beiwu.arcaneterminus.client.LimitInfusionBookPage;
 import com.beiwu.arcaneterminus.client.TerminusRecipePage;
 import com.beiwu.arcaneterminus.recipe.LimitMatrixInfusionRecipe;
 import com.beiwu.arcaneterminus.registry.ATBlocks;
@@ -32,6 +33,28 @@ public abstract class RecipeDisplayWidgetMixin {
             args = "stringValue=gui.thaumaturge.recipe_type.infusion"))
     private static String arcaneTerminus$infusionLabel(String original, @Local(argsOnly = true) IInfusionRecipe recipe) {
         return recipe instanceof LimitMatrixInfusionRecipe ? "gui.arcane_terminus.limit_matrix_infusion" : original;
+    }
+
+    @Inject(method = "drawInfusionPage", at = @At("HEAD"))
+    private static void arcaneTerminus$limitInfusionBackground(GuiGraphics graphics, int cx, int cy,
+            IInfusionRecipe recipe, CallbackInfo ci) {
+        if (recipe instanceof LimitMatrixInfusionRecipe) LimitInfusionBookPage.renderBackground(graphics, cx, cy);
+    }
+
+    @WrapOperation(method = "drawInfusionPage", at = @At(value = "INVOKE",
+            target = "Lcom/leclowndu93150/thaumaturge/client/render/research/RecipeDisplayWidget;blitOverlay(Lnet/minecraft/client/gui/GuiGraphics;IIIIII)V",
+            ordinal = 0))
+    private static void arcaneTerminus$hideLimitOverlay0(GuiGraphics graphics, int x, int y, int u, int v, int w, int h,
+            Operation<Void> original, @Local(argsOnly = true) IInfusionRecipe recipe) {
+        if (!(recipe instanceof LimitMatrixInfusionRecipe)) original.call(graphics, x, y, u, v, w, h);
+    }
+
+    @WrapOperation(method = "drawInfusionPage", at = @At(value = "INVOKE",
+            target = "Lcom/leclowndu93150/thaumaturge/client/render/research/RecipeDisplayWidget;blitOverlay(Lnet/minecraft/client/gui/GuiGraphics;IIIIII)V",
+            ordinal = 1))
+    private static void arcaneTerminus$hideLimitOverlay1(GuiGraphics graphics, int x, int y, int u, int v, int w, int h,
+            Operation<Void> original, @Local(argsOnly = true) IInfusionRecipe recipe) {
+        if (!(recipe instanceof LimitMatrixInfusionRecipe)) original.call(graphics, x, y, u, v, w, h);
     }
 
     @WrapOperation(method = "renderBlockPreview(Lnet/minecraft/client/gui/GuiGraphics;FFLjava/util/Map;FFFF[I)V",

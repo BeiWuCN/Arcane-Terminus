@@ -13,6 +13,8 @@ import com.beiwu.arcaneterminus.registry.ATBlockEntities;
 import com.beiwu.arcaneterminus.registry.ATGolems;
 import com.leclowndu93150.thaumaturge.content.golem.EntityThaumaturgeGolem;
 import committee.nova.mods.avaritia.common.item.tools.InfinityArmorItem;
+import java.util.LinkedHashSet;
+import java.util.Set;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -32,8 +34,26 @@ public final class IridescentWhiteHoleBlockEntity extends BlockEntity {
     private UUID owner;
     private WhiteHoleSettings display = WhiteHoleSettings.DEFAULT;
 
+    public static java.util.function.Consumer<IridescentWhiteHoleBlockEntity> clientTracker;
+    public static final Set<IridescentWhiteHoleBlockEntity> CLIENT_HOLES = new LinkedHashSet<>();
+
     public IridescentWhiteHoleBlockEntity(BlockPos pos, BlockState state) {
         super(ATBlockEntities.IRIDESCENT_WHITE_HOLE.get(), pos, state);
+    }
+
+    @Override
+    public void onLoad() {
+        super.onLoad();
+        if (level != null && level.isClientSide()) {
+            CLIENT_HOLES.add(this);
+            if (clientTracker != null) clientTracker.accept(this);
+        }
+    }
+
+    @Override
+    public void setRemoved() {
+        if (level != null && level.isClientSide()) CLIENT_HOLES.remove(this);
+        super.setRemoved();
     }
 
     public void assignOwner(Player player) {
@@ -120,8 +140,8 @@ public final class IridescentWhiteHoleBlockEntity extends BlockEntity {
 
     private static boolean wearsInfinityArmor(LivingEntity entity) {
         return entity.getItemBySlot(EquipmentSlot.HEAD).getItem() instanceof InfinityArmorItem
-                && entity.getItemBySlot(EquipmentSlot.CHEST).getItem() instanceof InfinityArmorItem
-                && entity.getItemBySlot(EquipmentSlot.LEGS).getItem() instanceof InfinityArmorItem
-                && entity.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof InfinityArmorItem;
+                || entity.getItemBySlot(EquipmentSlot.CHEST).getItem() instanceof InfinityArmorItem
+                || entity.getItemBySlot(EquipmentSlot.LEGS).getItem() instanceof InfinityArmorItem
+                || entity.getItemBySlot(EquipmentSlot.FEET).getItem() instanceof InfinityArmorItem;
     }
 }

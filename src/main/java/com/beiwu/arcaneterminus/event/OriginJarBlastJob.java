@@ -2,15 +2,19 @@ package com.beiwu.arcaneterminus.event;
 
 import com.beiwu.arcaneterminus.ArcaneTerminus;
 import com.beiwu.arcaneterminus.compat.ClaimProtection;
+import com.beiwu.arcaneterminus.network.BlastCompletePayload;
 import com.beiwu.arcaneterminus.registry.ATBlocks;
 import com.beiwu.arcaneterminus.config.ATServerConfigs;
 import it.unimi.dsi.fastutil.shorts.ShortOpenHashSet;
 import it.unimi.dsi.fastutil.shorts.ShortSet;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
+import java.util.UUID;
 import java.util.WeakHashMap;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.SectionPos;
@@ -38,6 +42,7 @@ public final class OriginJarBlastJob {
     private static final int MAX_SECTION_PACKETS_PER_TICK = 8;
     private static final Map<ServerLevel, ArrayDeque<OriginJarBlastJob>> QUEUES = new WeakHashMap<>();
 
+    private final Set<UUID> viewers = new HashSet<>();
     private final BlockPos origin;
     private final int radius;
     private final int fringe;
@@ -120,10 +125,17 @@ public final class OriginJarBlastJob {
             }
             while (!queue.isEmpty() && packetBudget > 0 && System.nanoTime() < deadline) {
                 OriginJarBlastJob job = queue.peekFirst();
+                int slice = job.sections.get(job.sectionIndex).chunkX;
                 int sent = job.advance(level, deadline, packetBudget);
                 packetBudget -= sent;
-                if (job.isDone()) queue.pollFirst();
-                else break;
+                if (job.isDone() || job.sections.get(job.sectionIndex).chunkX != slice) {
+                    var payload = new BlastCompletePayload(level.dimension().location());
+                    for (ServerPlayer player : level.players()) {
+                        if (job.viewers.contains(player.getUUID())) player.connection.send(payload);
+                    }
+                }
+                if (!job.isDone()) break;
+                queue.pollFirst();
             }
             if (queue.isEmpty()) iterator.remove();
         }
@@ -214,6 +226,7 @@ public final class OriginJarBlastJob {
         ClientboundSectionBlocksUpdatePacket packet = new ClientboundSectionBlocksUpdatePacket(sectionPos, cursor.changed, section);
         for (ServerPlayer player : level.getChunkSource().chunkMap.getPlayers(chunk.getPos(), false)) {
             player.connection.send(packet);
+            viewers.add(player.getUUID());
         }
         cursor.changed.clear();
         return true;

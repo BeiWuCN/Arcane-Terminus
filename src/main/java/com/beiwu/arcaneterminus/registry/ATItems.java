@@ -173,8 +173,8 @@ public final class ATItems {
             ITEMS.registerSimpleBlockItem(ATBlocks.ORIGIN_JAR,
             new Item.Properties().rarity(ModRarities.COSMIC.getValue()));
     public static final DeferredItem<BlockItem> IRIDESCENT_WHITE_HOLE =
-            ITEMS.registerSimpleBlockItem(ATBlocks.IRIDESCENT_WHITE_HOLE,
-            new Item.Properties().rarity(ModRarities.COSMIC.getValue()));
+            ITEMS.registerItem("iridescent_white_hole", properties -> new com.beiwu.arcaneterminus.item.WhiteHoleItem(ATBlocks.IRIDESCENT_WHITE_HOLE.get(), properties),
+                    new Item.Properties().rarity(ModRarities.COSMIC.getValue()));
 
     public static final DeferredItem<InfinitusCollectorItem> INFINITUS_COLLECTOR = ITEMS.registerItem(
             "infinitus_collector",

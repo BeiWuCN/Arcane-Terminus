@@ -57,9 +57,12 @@
     "ResearchNotesMixin",
     "RunicShieldingMixin",
     "ScanSkyMixin",
-    "WhiteHoleBlockProtectionMixin"
+    "WhiteHoleBlockProtectionMixin",
+    "WhiteHoleServerHitMixin"
   ],
   "client": [
+    "client.WhiteHolePlacementMixin",
+    "client.WhiteHoleRaycastMixin",
     "client.WarpFogStateMixin",
     "client.TaintEnvironmentClientEventsMixin",
     "client.GuiItemBackgroundMixin",

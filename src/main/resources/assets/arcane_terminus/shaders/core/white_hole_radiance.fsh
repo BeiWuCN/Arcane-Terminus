@@ -5,6 +5,8 @@ uniform mat4 InverseViewProjection;
 uniform vec4 Volume;
 uniform float Phase;
 uniform float BaseRadius;
+uniform float HaloEnabled;
+uniform float LightingEnabled;
 in vec2 texCoord;
 out vec4 fragColor;
 
@@ -26,15 +28,22 @@ void main() {
     vec3 surface = positionAt(texCoord, depth);
     vec3 offset = (surface - Volume.xyz) / Volume.w;
     float r = length(offset);
-    vec3 ray = normalize(surface);
+    // View bobbing shifts the eye relative to the camera used for Volume.
+    vec4 eye = InverseViewProjection[2];
+    vec3 origin = eye.xyz / eye.w;
+    vec3 ray = normalize(positionAt(texCoord, 0.5) - origin);
+    vec3 toCenter = Volume.xyz - origin;
     float along = dot(offset, ray);
-    float impact = length(offset - along * ray) * BaseRadius;
+    float forwardDistance = dot(toCenter, ray);
+    float facing = forwardDistance / max(length(toCenter), 0.0001);
+    float impact = length(toCenter - forwardDistance * ray) * BaseRadius / Volume.w;
     vec3 tint = cos(Phase + vec3(0.0, -2.094395, 2.094395));
-    float halo = 1.0 - smoothstep(0.30, 1.56, impact);
-    vec3 glow = (0.78 + 0.22 * tint) * (0.16 * halo * halo) * smoothstep(-0.18, 0.18, along * BaseRadius);
+    float halo = smoothstep(0.0, 0.6, facing) * (1.0 - smoothstep(0.30, 1.56, impact));
+    vec3 glow = HaloEnabled * (0.78 + 0.22 * tint) * (0.16 * halo * halo) * smoothstep(-0.18, 0.18, along * BaseRadius);
 
     // At normal size the block face pass also tests intervening blocks.
-    if (Volume.w > BaseRadius && depth < 1.0 && r < 1.0 && r * BaseRadius > 0.375) {
+    vec3 local = abs(offset) * BaseRadius;
+    if (LightingEnabled > 0.5 && depth < 1.0 && r < 1.0 && max(max(local.x, local.y), local.z) > 0.376) {
         // Use the nearest surface on each axis at stairs, fences and cutout edges.
         vec2 pixel = 1.0 / vec2(textureSize(SceneDepth, 0));
         vec3 dx = tangent(surface, vec2(pixel.x, 0.0));

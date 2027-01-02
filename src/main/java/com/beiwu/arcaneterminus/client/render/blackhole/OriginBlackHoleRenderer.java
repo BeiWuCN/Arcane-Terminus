@@ -340,6 +340,9 @@ public final class OriginBlackHoleRenderer {
 
     static int[] bounds(Vec3 relative, float radius, Matrix4f transform, RenderTarget main) {
         int width = main.width, height = main.height;
+        if (Math.abs(relative.x) <= radius && Math.abs(relative.y) <= radius && Math.abs(relative.z) <= radius) {
+            return new int[]{0, 0, width, height};
+        }
         float minX = 1, minY = 1, maxX = -1, maxY = -1;
         boolean near = false, inFront = false;
         for (int x = -1; x <= 1; x += 2) for (int y = -1; y <= 1; y += 2) for (int z = -1; z <= 1; z += 2) {

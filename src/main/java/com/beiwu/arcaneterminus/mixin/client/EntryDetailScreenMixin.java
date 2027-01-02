@@ -1,6 +1,10 @@
 package com.beiwu.arcaneterminus.mixin.client;
 
 import com.beiwu.arcaneterminus.ArcaneTerminus;
+import com.leclowndu93150.thaumaturge.api.research.IResearchEntry;
+import com.llamalad7.mixinextras.injector.ModifyReturnValue;
+import java.util.List;
+import net.minecraft.core.Holder;
 import com.leclowndu93150.thaumaturge.api.research.scan.ScanKeys;
 import com.leclowndu93150.thaumaturge.client.screen.research.EntryDetailScreen;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
@@ -28,6 +32,20 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(EntryDetailScreen.class)
 public abstract class EntryDetailScreenMixin {
     @Shadow @Final private ResourceLocation entryId;
+    @Shadow @Final private Holder<IResearchEntry> entry;
+    @Shadow private boolean isComplete;
+
+    @ModifyReturnValue(method = "displayRecipes", at = @At("RETURN"))
+    private List<ResourceLocation> arcaneTerminus$completedRecipes(List<ResourceLocation> recipes) {
+        if (!isComplete || !ArcaneTerminus.MODID.equals(entryId.getNamespace())) return recipes;
+        for (var stage : entry.value().stages()) {
+            for (var id : stage.recipes()) {
+                if (!recipes.contains(id)) recipes.add(id);
+            }
+        }
+        return recipes;
+    }
+
 
     @WrapOperation(method = "handleRecipeIngredientClick", at = @At(value = "INVOKE",
             target = "Lcom/leclowndu93150/thaumaturge/client/screen/research/EntryDetailScreen;findRecipeProducing(Lnet/minecraft/world/item/Item;)Lnet/minecraft/resources/ResourceLocation;"))
